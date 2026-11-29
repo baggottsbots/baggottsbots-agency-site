@@ -200,6 +200,16 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDFXLBJ2WC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZDFXLBJ2WC');</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MSWVBVN');</script>
+<!-- TRACKING:HEAD END -->
 <script data-lp-token-hydrate>
 (function(){try{
   var slug="digital-marketing-agency-bluffton-sc";
@@ -220,16 +230,6 @@
   if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
 }catch(e){}})();
 </script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
-
-<!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
-<!-- Google Analytics (GA4) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDFXLBJ2WC"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZDFXLBJ2WC');</script>
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MSWVBVN');</script>
-<!-- TRACKING:HEAD END -->
 
 <script data-field-replace>
 (function(){
@@ -933,7 +933,8 @@
         gsap.set('.hero-monogram', { xPercent: -50, x: 0, rotation: -8 });
 
         var tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-        tl.from(heroCopy, { autoAlpha: 0, y: 70, duration: 1.1, stagger: .14 })
+        heroCopy.forEach(function (el) { el.classList.add('gsap-anim'); });
+        tl.fromTo(heroCopy, { autoAlpha: 0, y: 70 }, { autoAlpha: 1, y: 0, duration: 1.1, stagger: { each: .14, onComplete: function () { gsap.set(this.targets()[0], { clearProps: 'transform' }); this.targets()[0].classList.remove('gsap-anim'); } } })
           .from('.hero-art .orbit', { autoAlpha: 0, scale: .5, rotation: -40, duration: 1.5 }, .1)
           .fromTo('.hero-monogram',
             { autoAlpha: 0, y: 70, clipPath: 'inset(100% -30% -30% -30%)' },
@@ -1092,6 +1093,7 @@
 (function(){var pop=document.getElementById('bbPop');var back=document.getElementById('bbBack');var closeBtn=document.getElementById('bbClose');var seen=false;try{seen=sessionStorage.getItem('bbPopSeen')==='1'}catch(e){}function show(){back.classList.add('bb-show');pop.classList.add('bb-show');pop.setAttribute('aria-hidden','false')}function hide(){back.classList.remove('bb-show');pop.classList.remove('bb-show');pop.setAttribute('aria-hidden','true');try{sessionStorage.setItem('bbPopSeen','1')}catch(e){}}if(!seen)setTimeout(show,7000);closeBtn.addEventListener('click',hide);back.addEventListener('click',hide);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('bb-show'))hide()});pop.querySelectorAll('a').forEach(function(a){a.addEventListener('click',hide)})})();
 </script>
 <style id="bb-home-hero-guard">
+#home .hero-grid > div:first-child > a.btn[data-hero]{position:relative;z-index:1}
 /* Keep inner-page hero rules from the shared stylesheet off the home hero */
 @media (max-width:767px){
   main > section#home{padding-top:0;padding-bottom:0}
