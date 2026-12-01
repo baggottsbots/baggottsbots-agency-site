@@ -1,184 +1,93 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10100f">
-  
-  
-  
-  <meta name="author" content="Ryan Baggott">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="geo.region" content="US-SC">
-  <meta name="geo.placename" content="Bluffton, South Carolina">
-  <meta name="geo.position" content="32.2440;-80.8615">
-  <meta name="ICBM" content="32.2440, -80.8615">
-  <link rel="canonical" href="https://baggottsbots.com/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0a0a">
 
-  
-  <meta property="og:site_name" content="BaggottsBOTs Digital Marketing Agency">
-  
-  
-  
-  
-  
-  
-  
-  <meta property="og:locale" content="en_US">
-  
-  <meta name="twitter:site" content="@baggottsbots">
-  
-  
-  
 
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Hide animated elements only while JS is running; failsafe reveals everything after 4s no matter what -->
-  <script>
-    (function(){
-      var root = document.documentElement;
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!reduce) {
-        root.classList.add('anim-pending');
-        setTimeout(function(){ root.classList.remove('anim-pending'); }, 4000);
-      }
-    })();
-  </script>
+<meta name="author" content="Ryan Baggott">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="geo.region" content="US-SC">
+<meta name="geo.placename" content="Bluffton, South Carolina">
+<meta name="geo.position" content="32.2440;-80.8615">
+<meta name="ICBM" content="32.2440, -80.8615">
+<link rel="canonical" href="https://baggottsbots.com/">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://baggottsbots.com/#business",
-        "name": "BaggottsBOTs Digital Marketing Agency",
-        "url": "https://baggottsbots.com/",
-        "description": "Digital marketing agency in Bluffton, SC offering website design, SEO, social media management, video production, Google Ads, paid social ads and AI automation for Bluffton, Hilton Head Island and Beaufort businesses.",
-        "telephone": "+1-843-505-1657",
-        "email": "ryan@baggottsbots.com",
-        "image": "https://paymegpt.com/objects/quick-uploads/2/817ef3ef7a1ea727.jpg",
-        "logo": "https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg",
-        "priceRange": "$$",
-        "openingHours": "Mo-Su 00:00-23:59",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Bluffton",
-          "addressRegion": "SC",
-          "addressCountry": "US"
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Bluffton, SC"
-          },
-          {
-            "@type": "City",
-            "name": "Hilton Head Island, SC"
-          },
-          {
-            "@type": "City",
-            "name": "Beaufort, SC"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Beaufort County, SC"
-          }
-        ],
-        "founder": {
-          "@type": "Person",
-          "name": "Ryan Baggott",
-          "url": "https://baggottsbots.com/about/",
-          "sameAs": [
-            "https://www.facebook.com/BaggottsBots",
-            "https://www.youtube.com/@PAYMEGPT",
-            "https://x.com/PayMeGPT",
-            "https://www.instagram.com/paymegpt/",
-            "https://www.linkedin.com/in/ryanbaggott",
-            "https://chatbotbuilder.ai",
-            "https://paymegpt.com",
-            "https://x.com/baggottsbots",
-            "https://www.youtube.com/@baggottsbotsdigitalmarketi9524"
-          ]
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Digital Marketing Services",
-          "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Design", "url": "https://baggottsbots.com/services/website-design/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO and Blogging", "url": "https://baggottsbots.com/services/website-design/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Management", "url": "https://baggottsbots.com/services/social-media-management/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Ads", "url": "https://baggottsbots.com/services/google-ads-management/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paid Social Ads", "url": "https://baggottsbots.com/services/social-media-management/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Video Production", "url": "https://baggottsbots.com/services/video-production/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Email Marketing", "url": "https://baggottsbots.com/services/email-marketing/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Agents and Chatbots", "url": "https://baggottsbots.com/services/ai-agents-chatbots/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Training and Workshops", "url": "https://baggottsbots.com/services/ai-training-workshops/" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Development", "url": "https://baggottsbots.com/services/custom-software-development/" } }
-          ]
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://baggottsbots.com/#website",
-        "name": "BaggottsBOTs Digital Marketing Agency",
-        "url": "https://baggottsbots.com/"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://baggottsbots.com/#faq",
-        "mainEntity": [
-          { "@type": "Question", "name": "Is BaggottsBOTs a digital marketing agency in Bluffton, SC?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. BaggottsBOTs Digital Marketing Agency is based in Bluffton, South Carolina, and serves local and growing businesses in Hilton Head Island, Beaufort, Beaufort County, and the wider Lowcountry. We also work with clients online." } },
-          { "@type": "Question", "name": "Do I need every service?", "acceptedAnswer": { "@type": "Answer", "text": "Nope. We start with your goals and the biggest gap in your current setup. That might mean better video, a new website, a chatbot, or a connected campaign, not everything at once." } },
-          { "@type": "Question", "name": "What happens on the free strategy call?", "acceptedAnswer": { "@type": "Answer", "text": "We'll talk about your business, your customers, and where marketing feels stuck. Then we'll identify useful next steps and whether working together makes sense. No obligation to buy." } },
-          { "@type": "Question", "name": "Do you offer video production and social media management in Hilton Head Island and Beaufort?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Video production, editing, and social media management are core services across Bluffton, Hilton Head Island, and Beaufort, SC. We shoot on location in the Lowcountry and handle the editing, posting, and paid promotion." } },
-          { "@type": "Question", "name": "Will AI replace the human side of my business?", "acceptedAnswer": { "@type": "Answer", "text": "That's not the goal. AI handles repeat questions and routine follow-up so you can spend more time on people. We plan the voice, boundaries, and human handoff around your business." } },
-          { "@type": "Question", "name": "How much does digital marketing cost in the Lowcountry?", "acceptedAnswer": { "@type": "Answer", "text": "Most local projects start at $500. Websites start at $750, social media management starts at $1,250 per month plus ad spend, and our All-In plan starts at $3,997 per month. Final pricing is scoped on a free strategy call, and you get a clear proposal before committing." } }
-        ]
-      }
-    ]
-  }
-  </script>
+<meta property="og:site_name" content="BaggottsBOTs Digital Marketing Agency">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ink: '#10100f',
-            panel: '#191918',
-            gold: '#FF00D4',
-            violet: '#8A2BFF',
-            electric: '#2D5BFF',
-            cream: '#f2f0e8',
-            muted: '#a7a79d'
-          },
-          fontFamily: {
-            sans: ['DM Sans', 'sans-serif'],
-            display: ['Barlow Condensed', 'sans-serif']
-          }
-        }
-      }
-    };
-  </script>
-  
-  <noscript>
-    <style>
-      [data-aos], [data-hero] { opacity: 1 !important; transform: none !important; }
-      .js-only { display: none !important; }
-    </style>
-  </noscript>
 
-<style id="bb-button-text-guard">
-/* Keep button text readable everywhere: blog link rules must never recolor buttons */
-.article a.btn, .article a.btn:visited, .svcpage a.btn, .svcpage a.btn:visited { color: #f2f0e8; text-decoration: none; }
-.article a.btn-gold:hover, .svcpage a.btn-gold:hover { color: #f2f0e8; text-decoration: none; }
-.article a.btn:not(.btn-gold):hover, .svcpage a.btn:not(.btn-gold):hover { color: #FF00D4; text-decoration: none; }
+
+
+
+
+
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:site" content="@baggottsbots">
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://paymegpt.com/objects/quick-uploads/2/2b573a6520f97b6a.jpg" crossorigin>
+<script>(function(){var r=document.documentElement;r.className+=' js lock';setTimeout(function(){r.classList.remove('lock')},7000)})()</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://baggottsbots.com/#business","name":"BaggottsBOTs Digital Marketing Agency","url":"https://baggottsbots.com/","description":"Digital marketing agency in Bluffton, SC offering website design, SEO, social media management, video production, Google Ads, paid social ads and AI automation for Bluffton, Hilton Head Island and Beaufort businesses.","telephone":"+1-843-505-1657","email":"ryan@baggottsbots.com","image":"https://paymegpt.com/objects/quick-uploads/2/817ef3ef7a1ea727.jpg","logo":"https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg","priceRange":"$$","openingHours":"Mo-Su 00:00-23:59","address":{"@type":"PostalAddress","addressLocality":"Bluffton","addressRegion":"SC","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Bluffton, SC"},{"@type":"City","name":"Hilton Head Island, SC"},{"@type":"City","name":"Beaufort, SC"},{"@type":"AdministrativeArea","name":"Beaufort County, SC"}],"founder":{"@type":"Person","name":"Ryan Baggott","url":"https://baggottsbots.com/about/","sameAs":["https://www.facebook.com/BaggottsBots","https://www.youtube.com/@PAYMEGPT","https://x.com/PayMeGPT","https://www.instagram.com/paymegpt/","https://www.linkedin.com/in/ryanbaggott","https://chatbotbuilder.ai","https://paymegpt.com","https://x.com/baggottsbots","https://www.youtube.com/@baggottsbotsdigitalmarketi9524"]},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Digital Marketing Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website Design","url":"https://baggottsbots.com/services/website-design/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"SEO and Blogging","url":"https://baggottsbots.com/services/website-design/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Social Media Management","url":"https://baggottsbots.com/services/social-media-management/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Google Ads","url":"https://baggottsbots.com/services/google-ads-management/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Paid Social Ads","url":"https://baggottsbots.com/services/social-media-management/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Video Production","url":"https://baggottsbots.com/services/video-production/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Email Marketing","url":"https://baggottsbots.com/services/email-marketing/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Agents and Chatbots","url":"https://baggottsbots.com/services/ai-agents-chatbots/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Training and Workshops","url":"https://baggottsbots.com/services/ai-training-workshops/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom Software Development","url":"https://baggottsbots.com/services/custom-software-development/"}}]}},{"@type":"WebSite","@id":"https://baggottsbots.com/#website","name":"BaggottsBOTs Digital Marketing Agency","url":"https://baggottsbots.com/"},{"@type":"FAQPage","@id":"https://baggottsbots.com/#faq","mainEntity":[{"@type":"Question","name":"Is BaggottsBOTs a digital marketing agency in Bluffton, SC?","acceptedAnswer":{"@type":"Answer","text":"Yes. BaggottsBOTs Digital Marketing Agency is based in Bluffton, South Carolina, and serves local and growing businesses in Hilton Head Island, Beaufort, Beaufort County, and the wider Lowcountry. We also work with clients online."}},{"@type":"Question","name":"Do I need every service?","acceptedAnswer":{"@type":"Answer","text":"Nope. We start with your goals and the biggest gap in your current setup. That might mean better video, a new website, a chatbot, or a connected campaign, not everything at once."}},{"@type":"Question","name":"What happens on the free strategy call?","acceptedAnswer":{"@type":"Answer","text":"We'll talk about your business, your customers, and where marketing feels stuck. Then we'll identify useful next steps and whether working together makes sense. No obligation to buy."}},{"@type":"Question","name":"Do you offer video production and social media management in Hilton Head Island and Beaufort?","acceptedAnswer":{"@type":"Answer","text":"Yes. Video production, editing, and social media management are core services across Bluffton, Hilton Head Island, and Beaufort, SC. We shoot on location in the Lowcountry and handle the editing, posting, and paid promotion."}},{"@type":"Question","name":"Will AI replace the human side of my business?","acceptedAnswer":{"@type":"Answer","text":"That's not the goal. AI handles repeat questions and routine follow-up so you can spend more time on people. We plan the voice, boundaries, and human handoff around your business."}},{"@type":"Question","name":"How much does digital marketing cost in the Lowcountry?","acceptedAnswer":{"@type":"Answer","text":"Most local projects start at $500. Websites start at $750, social media management starts at $1,250 per month plus ad spend, and our All-In plan starts at $3,997 per month. Final pricing is scoped on a free strategy call, and you get a clear proposal before committing."}}]}]}</script>
+
+<style id="bb-popup-css">
+.bb-back{position:fixed;inset:0;z-index:9998;background:rgba(5,5,5,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .45s ease}
+.bb-back.bb-show{opacity:1;pointer-events:auto}
+.bb-pop{position:fixed;left:50%;top:50%;z-index:9999;width:440px;max-width:calc(100vw - 28px);max-height:calc(100dvh - 28px);transform:translate(-50%,-46%) scale(.96);opacity:0;pointer-events:none;transition:transform .7s cubic-bezier(.2,.9,.25,1.08),opacity .45s ease}
+.bb-pop.bb-show{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+.nl-card{position:relative;overflow:hidden auto;max-height:calc(100dvh - 28px);border-radius:28px;background:#0d0d0d;color:#fff;padding:34px 30px 26px;box-shadow:0 40px 120px -20px #8A2BFF77,0 0 80px -30px #FF00D488}
+.nl-card::before{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;background:linear-gradient(135deg,#FF00D4,#8A2BFF 50%,#2D5BFF);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.nl-glow{position:absolute;left:-30%;right:-30%;top:-190px;height:320px;background:radial-gradient(closest-side,#FF00D455,#8A2BFF22 55%,transparent);filter:blur(24px);pointer-events:none;animation:nlGlow 7s ease-in-out infinite alternate}
+@keyframes nlGlow{from{transform:translateX(-8%)}to{transform:translateX(8%)}}
+.nl-in{position:relative}
+.nl-eb{display:inline-flex;align-items:center;gap:8px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.nl-eb i{width:7px;height:7px;border-radius:50%;background:linear-gradient(90deg,#FF00D4,#8A2BFF);box-shadow:0 0 12px #FF00D4}
+.nl-h{margin:14px 0 10px;font-size:clamp(1.9rem,1.5rem + 2vw,2.5rem);line-height:1.02;letter-spacing:-.05em;font-weight:400}
+.nl-h span{background:linear-gradient(90deg,#FF00D4,#8A2BFF 55%,#2D5BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-p{font-size:.98rem;line-height:1.4;color:rgba(255,255,255,.62);margin:0 0 20px}
+.nl-f{display:grid;gap:10px}
+.nl-fl{position:relative;display:block}
+.nl-fl input{width:100%;height:54px;padding:20px 16px 6px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:1rem;outline:none;transition:border-color .25s,background .25s,box-shadow .25s}
+.nl-fl input:focus{border-color:#8A2BFF;background:rgba(255,255,255,.08);box-shadow:0 0 0 4px #8A2BFF33}
+.nl-fl span{position:absolute;left:16px;top:17px;font-size:.98rem;color:rgba(255,255,255,.5);pointer-events:none;transition:transform .2s,font-size .2s,color .2s;transform-origin:left top}
+.nl-fl input:focus+span,.nl-fl input:not(:placeholder-shown)+span{transform:translateY(-10px);font-size:.7rem;color:rgba(255,255,255,.7)}
+.nl-fl.nl-bad input{border-color:#ff5c8a}
+.nl-ck{display:flex;align-items:flex-start;gap:12px;margin:6px 0 4px;font-size:.84rem;line-height:1.35;color:rgba(255,255,255,.7);cursor:pointer}
+.nl-ck input{position:absolute;opacity:0;width:22px;height:22px;margin:0}
+.nl-box{flex:none;width:22px;height:22px;border-radius:7px;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:background .2s,border-color .2s,transform .2s}
+.nl-box svg{width:13px;height:13px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .3s ease}
+.nl-ck input:checked+.nl-box{background:linear-gradient(135deg,#FF00D4,#8A2BFF);border-color:transparent;transform:scale(1.06)}
+.nl-ck input:checked+.nl-box svg{stroke-dashoffset:0}
+.nl-ck input:focus-visible+.nl-box{outline:2px solid #8A2BFF;outline-offset:3px}
+.nl-ck.nl-bad .nl-box{border-color:#ff5c8a;box-shadow:0 0 0 4px #ff5c8a33}
+.nl-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:54px;margin-top:8px;border:0;border-radius:27px;background:#fcfcfc;color:#0d0d0d;font:inherit;font-size:1rem;font-weight:500;cursor:pointer;transition:transform .25s,box-shadow .25s,opacity .25s}
+.nl-btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -10px #FF00D4aa}
+.nl-btn[disabled]{opacity:.6;cursor:wait;transform:none}
+.nl-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nl-err{min-height:18px;margin:6px 0 0;font-size:.82rem;color:#ff8fae;text-align:center}
+.nl-fine{margin:6px 0 0;font-size:.74rem;color:rgba(255,255,255,.42);text-align:center}
+.nl-ok{display:none;text-align:center;padding:26px 0 14px}
+.nl-done .nl-form{display:none}
+.nl-done .nl-ok{display:block;animation:nlUp .6s cubic-bezier(.2,.9,.25,1.1) both}
+@keyframes nlUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.nl-tick{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:linear-gradient(135deg,#FF00D4,#8A2BFF 55%,#2D5BFF);display:grid;place-items:center;box-shadow:0 0 50px -6px #FF00D4}
+.nl-tick svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40}
+.nl-done .nl-tick svg{animation:nlTick .5s .25s ease forwards}
+@keyframes nlTick{to{stroke-dashoffset:0}}
+.bb-close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;font-size:18px;line-height:1;cursor:pointer;z-index:3;transition:background .2s,transform .2s}
+.bb-close:hover{background:rgba(255,255,255,.16);transform:rotate(90deg)}
+.bb-close:focus-visible,.nl-btn:focus-visible{outline:2px solid #8A2BFF;outline-offset:3px}
+@media (max-width:480px){.nl-card{padding:30px 20px 22px;border-radius:24px}}
+@media (prefers-reduced-motion: reduce){.bb-pop,.bb-back{transition:none}.nl-glow,.nl-done .nl-ok,.nl-done .nl-tick svg{animation:none}.nl-tick svg{stroke-dashoffset:0}}
 </style>
+<script id="bb2-loader">(function(d,w){if(w.__bb2l)return;w.__bb2l=1;var h=d.createElement('style');h.id='bb2-hide';h.textContent='body{opacity:0!important}';d.head.appendChild(h);var done=function(){var e=d.getElementById('bb2-hide');if(e)e.parentNode.removeChild(e)};setTimeout(done,3500);fetch('https://paymegpt.com/p/PCcSjEzr',{credentials:'omit'}).then(function(r){return r.text()}).then(function(t){var a=t.indexOf('/*BB2-SKIN-START*/'),b=t.indexOf('/*BB2-SKIN-END*/');if(a<0||b<a)throw 0;var s=d.createElement('script');s.textContent=t.slice(a,b);d.head.appendChild(s)}).catch(done)})(document,window)</script>
 
 <!-- SEO Meta Tags -->
 <title>Digital Marketing Agency in Bluffton, SC | BaggottsBOTs</title>
@@ -200,7 +109,6 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 
 <!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
 <!-- Google Analytics (GA4) -->
@@ -208,7 +116,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZDFXLBJ2WC');</script>
 
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MSWVBVN');</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9JV3CX4');</script>
 <!-- TRACKING:HEAD END -->
 <script data-lp-token-hydrate>
 (function(){try{
@@ -496,640 +404,546 @@
   });
 })();
 </script>
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="font-sans antialiased">
-  <svg xmlns="http://www.w3.org/2000/svg" class="absolute h-0 w-0 overflow-hidden" aria-hidden="true">
-    <defs>
-      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
-      <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-      <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 6 4 4 5-7 5 7 4-4-2 12H5L3 6ZM5 21h14"/></symbol>
-      <symbol id="i-social" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9H13a8.5 8.5 0 0 1 8 8v.5Z"/><path d="M8 10h8M8 14h5"/></symbol>
-      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3M7 9l5 3-5 3V9Z"/></symbol>
-      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 9-9M17 3h4v4"/></symbol>
-      <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 13h5M7 16h9"/></symbol>
-      <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6M1 11v5M23 11v5"/><circle cx="12" cy="2" r="1"/></symbol>
-      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7l1-7Z"/></symbol>
-      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    </defs>
-  </svg>
-  <a href="#main" class="fixed -top-20 left-4 z-[100] bg-gold px-5 py-3 text-sm font-bold text-ink focus:top-4">Skip to content</a>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M4 17 10 11l4 4 6-8M15 7h5v5"/></symbol><symbol id="star" viewBox="0 0 24 24"><path d="m12 4 2.4 5 5.6.7-4.1 3.9 1 5.5L12 16.5l-4.9 2.6 1-5.5L4 9.7 9.6 9Z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pre" id="pre" aria-hidden="true"><div><img src="https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg" alt="" width="64" height="64"><b>BaggottsBOTs</b><span><i id="preN">0</i>%</span></div></div>
+<div class="tb" aria-hidden="true"></div>
 
-  <header data-section="navbar" class="sticky top-0 z-40 border-b border-white/10 bg-black">
-    <div class="container-wide flex h-[86px] items-center justify-between gap-6">
-      <a href="#home" aria-label="BaggottsBOTs Digital Marketing Agency home" class="flex shrink-0 items-center gap-3">
-        <img src="https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg" alt="BaggottsBOTs Digital Marketing Agency logo, Bluffton SC" width="40" height="40" class="h-14 w-14 object-contain sm:h-10 sm:w-10">
-        <span class="font-display text-[22px] font-bold uppercase leading-none tracking-tight">BaggottsBOTs<span class="text-gold">.</span><br><span class="block pt-1 font-sans text-[8px] font-medium tracking-[.3em]">DIGITAL MARKETING AGENCY</span></span>
-      </a>
-      <nav aria-label="Main navigation" class="hidden items-center gap-8 lg:flex">
-  <a class="nav-link" href="https://baggottsbots.com/" aria-current="page" style="color:#FF00D4">Home</a>
-  <a class="nav-link" href="https://baggottsbots.com/services/">Services</a>
-  <a class="nav-link" href="https://baggottsbots.com/pricing/">Pricing</a>
-  <a class="nav-link" href="https://baggottsbots.com/about/">About</a>
-  <a class="nav-link" href="https://baggottsbots.com/blog/">Blog</a>
-  <a class="nav-link" href="https://baggottsbots.com/contact/">Contact</a>
-</nav>
-      <div class="flex items-center gap-3">
-        <a href="https://baggottsbots.com/book/" class="btn btn-gold hidden min-h-[43px] !px-5 !py-3 sm:inline-flex">Free strategy call <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-        <button id="menu-toggle" class="js-only p-2 text-gold lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon h-6 w-6"><use href="#i-menu"/></svg></button>
+<header class="hdr" id="hdr">
+  <a class="logo" href="#home" aria-label="BaggottsBOTs Digital Marketing Agency home"><img src="https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg" alt="BaggottsBOTs Digital Marketing Agency logo, Bluffton SC" width="44" height="44"></a>
+  <div class="pill"><button class="mt" id="menuT" aria-expanded="false" aria-controls="menu"><span aria-hidden="true"><i></i><i></i></span>Menu</button></div>
+  <a class="btn b-w cta" href="https://baggottsbots.com/book/">Free strategy call</a>
+  <nav class="menu" id="menu" aria-label="Main navigation">
+    <a href="https://baggottsbots.com/services/">Services</a>
+    <a href="https://baggottsbots.com/pricing/">Pricing</a>
+    <a href="https://baggottsbots.com/about/">About</a>
+    <a href="https://baggottsbots.com/blog/">Blog</a>
+    <a href="https://baggottsbots.com/contact/">Contact</a>
+    <div><a href="tel:+18435051657">+1 843-505-1657</a><a href="mailto:ryan@baggottsbots.com">Email</a><a href="https://www.facebook.com/BaggottsBots" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/baggottsbots" target="_blank" rel="noopener">X</a></div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="track" id="home" aria-label="BaggottsBOTs, digital marketing agency in Bluffton, SC">
+  <div class="stage" id="stage">
+    <div class="view">
+      <div class="fb" aria-hidden="true"><img id="fbA" crossorigin="anonymous" src="https://paymegpt.com/objects/quick-uploads/2/2b573a6520f97b6a.jpg" alt=""><img id="fbB" crossorigin="anonymous" src="https://paymegpt.com/objects/quick-uploads/2/947b6690a392854b.jpg" alt=""></div>
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <div class="lock" id="heroLock">
+        <div class="mq" aria-hidden="true"><div id="mqT"><span>Websites</span><span>SEO</span><span>Social</span><span>Video</span><span>Google Ads</span><span>Paid social</span><span>AI agents</span><span>Email</span></div></div>
+        <h1 class="hh">Bluffton's marketing agency that hits different.</h1>
+        <div class="hr">
+          <div><p class="lg mu">Digital marketing for Bluffton, Hilton Head Island and Beaufort businesses.</p><p class="note"><svg class="i"><use href="#star"/></svg>4.9 stars from 50+ Google reviews</p></div>
+          <a class="btn b-g" href="https://baggottsbots.com/book/">Let's talk<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a>
+        </div>
       </div>
+      <div class="cards" id="c0">
+        <div class="fc a1" data-t="24,4,-5"><small>Google reviews</small><b>4.9</b><span class="s5">★★★★★</span></div>
+        <div class="fc a2" data-t="-22,6,4"><small>The growth stack</small><svg viewBox="0 0 120 46" aria-hidden="true"><defs><linearGradient id="g1" x1="0" x2="1"><stop stop-color="#FF00D4"/><stop offset=".6" stop-color="#8A2BFF"/><stop offset="1" stop-color="#5f8bff"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8A2BFF" stop-opacity=".5"/><stop offset="1" stop-color="#8A2BFF" stop-opacity="0"/></linearGradient></defs><path d="M0 40 14 34 26 37 40 26 54 29 68 18 82 21 96 9 120 3V46H0Z" fill="url(#g2)"/><path id="gline" pathLength="1" d="M0 40 14 34 26 37 40 26 54 29 68 18 82 21 96 9 120 3" fill="none" stroke="url(#g1)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg><em>Attention &rarr; action</em></div>
+        <div class="fc a3" data-t="22,-4,3"><small>Election wins since 2022</small><b>6</b></div>
+        <div class="fc a4" data-t="-24,5,-3"><small>Tokens on OpenAI</small><b>10B+</b></div>
+        <div class="fc a5" data-t="5,14,-2"><small>G2 awards, 2024 to 2026</small><b>17</b><em>Chatbot Builder AI</em></div>
+      </div>
+      <div class="brand" id="brand" aria-hidden="true"><span>BaggottsBOTs</span></div>
+      <div class="cards sx" id="c1">
+        <div class="fc b1" data-t="20,6,-6"><small>Search-ready</small><b>Websites</b></div>
+        <div class="fc b2" data-t="24,-4,5"><small>Stops the scroll</small><b>Social</b></div>
+        <div class="fc b3" data-t="-22,5,-5"><small>Main-character energy</small><b>Video</b></div>
+      </div>
+      <div class="cards sx" id="c2">
+        <div class="fc b1" data-t="20,6,-6"><small>Ads with a job to do</small><b>Google Ads</b></div>
+        <div class="fc b2" data-t="24,-4,5"><small>Reach the right people</small><b>Paid social</b></div>
+        <div class="fc b3" data-t="-22,5,-5"><small><span class="dot"></span>One obvious next step</small><b>New lead</b></div>
+      </div>
+      <div class="cards sx" id="c3">
+        <div class="fc b1" data-t="20,6,-6"><small><span class="dot"></span>Online 24/7</small><b>AI agent</b></div>
+        <div class="fc b2 bub" data-t="24,-4,5">"Absolutely. I can help you find the right service."</div>
+        <div class="fc b3" data-t="-22,5,-5"><small>When it counts</small><b>Human handoff</b></div>
+      </div>
+      <p class="outro h4" id="outro">This is where it gets fun.</p>
+      <ol class="prog" id="prog" aria-label="How it works"><li><i></i><span><b>Step </b>01</span></li><li><i></i><span><b>Step </b>02</span></li><li><i></i><span><b>Step </b>03</span></li></ol>
+      <p class="note stn" id="stn"><svg class="i"><use href="#star"/></svg>Illustrative only</p>
     </div>
-    <nav id="mobile-menu" aria-label="Mobile navigation" class="container-wide border-t border-white/10 pb-5 pt-3" hidden>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/" aria-current="page" style="color:#FF00D4">Home</a>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/services/">Services</a>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/pricing/">Pricing</a>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/about/">About</a>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/blog/">Blog</a>
-  <a class="block py-3 text-sm" href="https://baggottsbots.com/contact/">Contact</a>
-  <a class="flex items-center gap-2 py-3 text-sm font-bold text-gold" href="https://baggottsbots.com/book/">Book a free strategy call <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-</nav>
-    <div class="scroll-progress" aria-hidden="true"></div>
-  </header>
-
-  <main id="main">
-    <section id="home" data-section="hero" class="relative overflow-hidden">
-      <div class="container-wide hero-grid pb-12 pt-16 md:pb-16 md:pt-20">
-        <div class="relative z-10">
-          <h1 data-hero class="display text-[65px] sm:text-[100px] lg:text-[118px] xl:text-[136px]"><span class="eyebrow mb-7 flex items-center gap-3 text-gold" style="display:flex;font-family:'DM Sans',sans-serif;line-height:1.5;letter-spacing:.2em;font-size:12px;font-weight:700;margin-bottom:24px"><span class="h-px w-7 bg-gold"></span>Digital marketing agency in Bluffton, SC</span>Bluffton's<br>marketing<br>agency that<br>hits<br><span class="text-gold">different.</span><span class="text-gold">*</span></h1>
-          <p data-hero id="hero-intro" class="mt-7 max-w-[440px] text-sm leading-[1.85] text-muted md:text-[15px]">BaggottsBOTs is a digital marketing agency for Bluffton, Hilton Head Island, and Beaufort businesses, offering <a href="https://baggottsbots.com/services/video-production/" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">video production</a>, <a href="https://baggottsbots.com/services/social-media-management/" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">social media management</a>, <a href="https://baggottsbots.com/services/google-ads-management/" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">paid ads</a>, and <a href="https://baggottsbots.com/services/ai-agents-chatbots/" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">AI automation</a>. Big-agency energy with local-business focus. We turn scrolls into conversations, and conversations into customers, with content, ads, and AI that never clocks out.</p>
-          <p data-hero class="mt-5 max-w-[440px] text-xs leading-relaxed text-muted"><span class="text-gold" aria-hidden="true">★★★★★</span> 4.9 stars from <strong class="font-bold text-cream">50+ Google reviews</strong>. Nearly twice as many as the other top-ranked Bluffton agencies.</p>
-          <a data-hero href="https://baggottsbots.com/book/" class="btn btn-gold mt-8">Let's build your growth plan <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-          <div data-hero class="mt-5 flex items-center gap-2 text-[10px] text-muted"><svg class="icon h-3.5 w-3.5 text-gold"><use href="#i-check"/></svg>Free strategy call. Real ideas. Zero pressure.</div>
-        </div>
-        <div class="hero-art" aria-label="Creative strategy, human connection, and AI automation working together">
-          <div class="orbit" data-hero aria-hidden="true"></div>
-          <div class="hero-crown absolute left-1/2 top-4 -translate-x-1/2 text-gold" data-hero aria-hidden="true"><svg class="icon h-12 w-12 rotate-[-8deg]"><use href="#i-crown"/></svg></div>
-          <div class="hero-monogram" data-hero aria-hidden="true">BB.</div>
-          <div class="float-card left-0 top-[84px] w-[195px] rotate-[-7deg] rounded-lg p-4" data-hero>
-            <div class="mb-4 flex items-center justify-between"><span class="eyebrow !text-[8px] text-muted">The growth stack</span><svg class="icon h-4 w-4 text-gold"><use href="#i-bolt"/></svg></div>
-            <div class="growth-bars flex items-end gap-1.5" aria-hidden="true">
-              <span class="h-6 w-full bg-gold/20"></span><span class="h-9 w-full bg-gold/30"></span><span class="h-8 w-full bg-gold/40"></span><span class="h-14 w-full bg-gold/60"></span><span class="h-16 w-full bg-gold/80"></span><span class="h-[82px] w-full bg-gold"></span>
-            </div>
-            <div class="mt-3 flex justify-between text-[9px] text-muted"><span>Attention</span><span class="text-gold">→ Action</span></div>
-          </div>
-          <div class="float-card right-[-5px] top-[238px] w-[238px] rotate-[6deg] rounded-lg p-4" data-hero>
-            <div class="flex items-center gap-2.5">
-              <span class="flex h-8 w-8 items-center justify-center rounded-full bg-gold/15 text-gold"><svg class="icon h-4 w-4"><use href="#i-bot"/></svg></span>
-              <div><div class="text-[11px] font-bold">Your AI wingman</div><div class="mt-1 flex items-center gap-1.5 text-[8px] text-muted"><span class="h-1 w-1 rounded-full bg-lime-400"></span>Always on. Even when you're not.</div></div>
-            </div>
-            <div class="mt-3 rounded bg-white/5 px-3 py-2.5 text-[10px] leading-relaxed text-stone-300">"Absolutely. I can help you find the right service. What do you need?"</div>
-            <div class="mt-2 text-right text-[8px] text-gold">An example of a better first reply <svg class="icon inline-block h-3.5 w-3.5" aria-hidden="true"><use href="#i-up-right"/></svg></div>
-          </div>
-          <div class="hero-247 absolute bottom-7 left-3 flex rotate-[-5deg] items-center gap-3 border-l-2 border-gold py-1 pl-3 md:bottom-10" data-hero>
-            <span class="font-display text-5xl font-bold text-gold">24/7</span>
-            <span class="eyebrow !text-[8px] !leading-[1.7] text-muted">Your business sleeps.<br>Your marketing shouldn't.</span>
-          </div>
-          <span class="hero-star absolute right-5 top-14 font-display text-6xl text-gold" data-hero aria-hidden="true">✳</span>
-          <div class="hero-tagline absolute bottom-1 right-5 text-[8px] uppercase tracking-[.2em] text-muted" data-hero>Human creativity × artificial intelligence</div>
-        </div>
-      </div>
-      <div class="border-y border-white/10 bg-[#151513]">
-        <div class="container-wide grid grid-cols-2 gap-y-8 py-8 lg:grid-cols-4">
-          <div class="border-r border-white/10 pr-5" data-aos="fade-up">
-            <div class="font-display text-5xl font-semibold text-gold">2019</div>
-            <div class="mt-2 text-[10px] text-muted">Marketing Lowcountry businesses since</div>
-          </div>
-          <div class="pl-6 lg:border-r lg:border-white/10" data-aos="fade-up" data-aos-delay="100">
-            <div class="font-display text-5xl font-semibold text-gold"><span data-count="6">6</span></div>
-            <div class="mt-2 text-[10px] text-muted">Election wins since 2022</div>
-          </div>
-          <div class="border-r border-white/10 pr-5 lg:pl-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="font-display text-5xl font-semibold text-gold"><span data-count="10">10</span>B+</div>
-            <div class="mt-2 text-[10px] text-muted">Tokens on OpenAI, honored by OpenAI</div>
-          </div>
-          <div class="pl-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="font-display text-5xl font-semibold text-gold">#1</div>
-            <div class="mt-2 text-[10px] text-muted">Easiest to use. Founder's chatbot platform, G2 Spring 2024</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="featured" aria-label="As featured in" class="border-b border-white/10 bg-[#121211] py-8">
-      <div class="container-wide flex flex-col items-start gap-5 md:flex-row md:items-center md:justify-between">
-        <p class="eyebrow shrink-0 !text-[10px] text-gold">As featured in</p>
-        <ul class="flex flex-wrap items-center gap-x-8 gap-y-3 font-display text-xl font-bold uppercase tracking-wide text-cream/70 md:text-2xl">
-          <li><a href="https://www.pmq.com/pmq-live-marketing-masters-ryan-baggott-on-chatbots-as-the-future-of-pizza-marketing/" target="_blank" rel="noopener" class="transition hover:text-gold">PMQ Pizza Magazine</a></li>
-          <li>The Southender</li>
-          <li><a href="https://voyagesavannah.com/interview/community-highlights-meet-ryan-baggott-of-baggottsbots-digital-marketing-agency/" target="_blank" rel="noopener" class="transition hover:text-gold">Voyage Savannah</a></li>
-          <li>Eat It and Like It</li>
-          <li><a href="https://www.g2.com/products/chatbot-builder-ai/reviews" target="_blank" rel="noopener" class="transition hover:text-gold">G2</a></li>
-          <li>Honored by OpenAI</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="services" data-section="features" class="py-20 md:py-28">
-      <div class="container-wide">
-        <div class="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end" data-aos="fade-up">
-          <div><h2 class="display text-6xl md:text-7xl"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:20px">01 / Digital marketing services in Bluffton, SC</span>Less noise.<br>More <span class="text-gold">"let's talk."</span></h2></div>
-          <p class="max-w-[335px] text-sm leading-relaxed text-muted">Not random posts and crossed fingers. A connected marketing engine for Bluffton, Hilton Head Island, and Beaufort businesses, built to get you noticed, get you leads, and keep the conversation going.</p>
-        </div>
-        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          <article id="social-media" class="service-card" data-aos="fade-up">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-social"/></svg><span class="font-display text-sm text-muted">01</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">Social that stops the scroll.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">Social media management for Bluffton and Hilton Head Island businesses. Strategy, content, and consistency. Show up with a voice people recognize, and a reason for them to care.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/services/social-media-management/" class="service-link eyebrow !text-[8px] text-gold">Social media management</a><a href="https://baggottsbots.com/book/" aria-label="Discuss social media management on a free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-          <article id="video-production" class="service-card" data-aos="fade-up" data-aos-delay="100">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-video"/></svg><span class="font-display text-sm text-muted">02</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">Video with main-character energy.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">Video production in Hilton Head Island, Bluffton, and Beaufort. From short-form reels to brand stories, we make your business look as good on screen as it is in real life.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/services/video-production/" class="service-link eyebrow !text-[8px] text-gold">Video production and editing</a><a href="https://baggottsbots.com/book/" aria-label="Discuss video production on a free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-          <article id="paid-social" class="service-card" data-aos="fade-up" data-aos-delay="200">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-target"/></svg><span class="font-display text-sm text-muted">03</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">Ads with a job to do.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">Paid social ads for Beaufort County. Reach the right people with creative that earns attention. Test, learn, and refine, without worshipping vanity metrics.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/services/social-media-management/" class="service-link eyebrow !text-[8px] text-gold">Paid social advertising</a><a href="https://baggottsbots.com/book/" aria-label="Discuss paid social advertising on a free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-          <article id="landing-pages" class="service-card" data-aos="fade-up">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-web"/></svg><span class="font-display text-sm text-muted">04</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">Websites that pull their weight.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">Website design for Lowcountry businesses. Fast, search-ready sites with a clear offer and one obvious next step, so every click has somewhere worth landing.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/services/website-design/" class="service-link eyebrow !text-[8px] text-gold">Website design and SEO</a><a href="https://baggottsbots.com/book/" aria-label="Discuss website design on a free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-          <article id="ai-automation" class="service-card" data-aos="fade-up" data-aos-delay="100">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-bot"/></svg><span class="font-display text-sm text-muted">05</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">A lead never left on read.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">AI chatbots and automation for South Carolina small businesses. Answer questions, capture inquiries, and power follow-up around the clock. Your new favorite team player.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/services/ai-agents-chatbots/" class="service-link eyebrow !text-[8px] text-gold">AI chatbots and automation</a><a href="https://baggottsbots.com/book/" aria-label="Discuss AI chatbots and automation on a free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-          <article class="service-card" data-aos="fade-up" data-aos-delay="200">
-            <div class="mb-9 flex items-center justify-between"><svg class="icon h-7 w-7 text-gold"><use href="#i-bolt"/></svg><span class="font-display text-sm text-muted">06</span></div>
-            <h3 class="font-display text-[29px] font-semibold uppercase">The magic? It all works together.</h3>
-            <p class="mb-7 mt-3 text-xs leading-[1.9] text-muted">Let's find the missing link in your marketing, and build a plan to fix it.</p>
-            <div class="flex items-center justify-between border-t border-white/10 pt-4"><a href="https://baggottsbots.com/book/" class="service-link eyebrow !text-[8px] text-gold">Get your free strategy call</a><a href="https://baggottsbots.com/book/" aria-label="Get your free strategy call"><svg class="icon service-arrow h-5 w-5"><use href="#i-up-right"/></svg></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" data-section="about" class="border-y border-white/10 bg-panel py-20 md:py-28">
-      <div class="container-wide grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-        <div class="relative" data-aos="fade-right">
-          <div class="absolute -left-3 -top-3 h-24 w-24 border-l-2 border-t-2 border-gold" aria-hidden="true"></div>
-          <div class="portrait-frame">
-            <img src="https://paymegpt.com/objects/quick-uploads/2/e112abc3f71abf3b.png" alt="Ryan Baggott, founder of BaggottsBOTs Digital Marketing Agency in Bluffton, SC and creator of PayMeGPT, known as the Chatbot King" class="portrait" loading="lazy" width="640" height="650">
-            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/60 to-transparent px-7 pb-7 pt-24">
-              <div class="eyebrow mb-2 !text-[9px] text-gold">Builder. Educator. Your unfair advantage.</div>
-              <div class="font-display text-5xl font-bold uppercase">The Chatbot King<span class="text-gold">.</span></div>
-            </div>
-          </div>
-          <div class="about-badge absolute -bottom-5 right-5 flex rotate-[-4deg] items-center gap-3 bg-gold px-5 py-4 text-ink">
-            <svg class="icon h-7 w-7"><use href="#i-crown"/></svg>
-            <span class="eyebrow !text-[9px] !leading-[1.6]">Not another agency guy.<br>An actual AI operator.</span>
-          </div>
-        </div>
-        <div data-aos="fade-up">
-          
-          <h2 class="display text-6xl md:text-7xl"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:20px">02 / Meet the founder of our Bluffton marketing agency</span>I didn't jump<br>on the AI wave.<br><span class="text-gold">I built the boat.</span></h2>
-          <div class="mt-7 space-y-4 text-sm leading-[1.9] text-muted">
-            <p>Known in the AI community as the <strong class="font-medium text-cream">Chatbot King</strong>, our founder Ryan Baggott went all-in on automation long before it became everyone's favorite buzzword.</p>
-            <p>He runs a no-code chatbot platform ranked <strong class="font-medium text-cream">#1 Easiest To Use in G2's Spring 2024 report</strong>, created <strong class="font-medium text-cream">PayMeGPT</strong> to help people build and monetize AI agents, and has reached 300,000 YouTube views by showing the work.</p>
-            <p>Live builds. Unfiltered AMAs. Real systems. Now that same builder mindset is helping <a href="#areas" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">Bluffton, Beaufort, and Hilton Head Island businesses</a> connect great marketing with the technology to follow through.</p>
-          </div>
-          <div class="my-7 border-l-2 border-gold pl-5">
-            <p class="font-display text-[26px] font-medium uppercase leading-tight">Less "look what AI can do."<br>More <span class="text-gold">"look what it can do for you."</span></p>
-          </div>
-          <a href="https://baggottsbots.com/about/" class="mb-4 inline-flex items-center gap-5 text-xs font-bold text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">Read Ryan's full story <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a><br>
-          <a href="https://baggottsbots.com/book/" class="inline-flex items-center gap-5 text-xs font-bold text-gold">Put a builder in your corner <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <section id="proof" data-section="testimonials" class="relative overflow-hidden py-20 md:py-24">
-      <div class="container-wide">
-        <div class="mb-12 text-center" data-aos="fade-up">
-          
-          <h2 class="display text-6xl md:text-7xl"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:20px">03 / Marketing results across the Lowcountry</span>Built in public.<br><span class="text-gold">Not on promises.</span></h2>
-          <p class="mx-auto mt-5 max-w-lg text-sm leading-relaxed text-muted">Award-winning restaurant social, campaign wins, and AI software recognized by OpenAI. That's the experience coming to your business.</p>
-        </div>
-        <div class="grid gap-9 md:grid-cols-3">
-  <article class="proof-card" data-aos="fade-up">
-    <div class="flex items-center justify-between"><span class="font-display text-5xl font-bold text-gold">2019</span><svg class="icon h-6 w-6 text-muted"><use href="#i-crown"/></svg></div>
-    <p class="mt-7 font-display text-[31px] font-semibold uppercase leading-tight">"Best Use of Social Media"</p>
-    <p class="mt-3 text-xs leading-[1.9] text-muted">SERG Restaurant Group, one of Hilton Head Island's largest restaurant groups, was named Best Use of Social Media in the Lowcountry by food writer Jesse Blanco. Ryan directed its digital marketing.</p>
-    <p class="eyebrow mt-6 !text-[8px] text-gold">Restaurant marketing / Hilton Head Island</p>
-  </article>
-  <article class="proof-card" data-aos="fade-up" data-aos-delay="100">
-    <div class="flex items-center justify-between"><span class="font-display text-5xl font-bold text-gold">6 wins</span><svg class="icon h-6 w-6 text-muted"><use href="#i-target"/></svg></div>
-    <p class="mt-7 font-display text-[31px] font-semibold uppercase leading-tight">Beaufort County election wins since 2022.</p>
-    <p class="mt-3 text-xs leading-[1.9] text-muted">From a 2022 sheriff re-election to five winning candidates in 2026: websites, video, paid social and AI follow-up that moved voters.</p>
-    <p class="eyebrow mt-6 !text-[8px] text-gold">Political campaigns / WinVotes.ai</p>
-  </article>
-  <article class="proof-card" data-aos="fade-up" data-aos-delay="200">
-    <div class="flex items-center justify-between"><span class="font-display text-5xl font-bold text-gold">10B+</span><svg class="icon h-6 w-6 text-muted"><use href="#i-bot"/></svg></div>
-    <p class="mt-7 font-display text-[31px] font-semibold uppercase leading-tight">Honored by OpenAI. #1 on G2.</p>
-    <p class="mt-3 text-xs leading-[1.9] text-muted">Ryan's platform Chatbot Builder AI passed 10 billion tokens on OpenAI and ranked #1 Easiest To Use in G2's Spring 2024 report. We build the tools we use for you.</p>
-    <p class="eyebrow mt-6 !text-[8px] text-gold">AI software / Built in-house</p>
-  </article>
-</div>
-<p class="mt-10 text-center"><a href="https://baggottsbots.com/about/" class="inline-flex items-center gap-3 text-xs font-bold text-gold">Restaurants, hotels, campaigns, contractors and more: see Ryan's full story <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a></p>
-      </div>
-    </section>
-
-    <section id="packages" data-section="pricing" class="border-y border-white/10 bg-[#141412] py-20 md:py-24">
-      <div class="container-wide">
-        <div class="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end" data-aos="fade-up">
-          <div><h2 class="display text-6xl md:text-7xl"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:20px">04 / Custom marketing plans for local businesses</span>No cookie-cutter<br><span class="text-gold">growth plans.</span></h2></div>
-          <p class="max-w-[350px] text-sm leading-relaxed text-muted">Start with the conversation, not a checkout. We'll recommend a scope and a custom price based on what your business actually needs.</p>
-        </div>
-        <div class="grid gap-5 lg:grid-cols-3">
-          <article class="flex flex-col border border-white/15 p-7" data-aos="fade-up">
-            <p class="eyebrow !text-[9px] text-muted">Get seen</p>
-            <h3 class="mt-4 font-display text-4xl font-bold uppercase">Build your presence.</h3>
-            <p class="mt-3 min-h-[60px] text-xs leading-[1.8] text-muted">For local businesses ready to look the part and show up consistently.</p>
-            <div class="my-6 border-y border-white/10 py-5"><p class="text-sm font-semibold">Custom-scoped for your business</p><p class="mt-1 text-[10px] text-muted">Clear deliverables. A proposal before you commit.</p></div>
-            <ul class="mb-7 space-y-4 text-xs text-stone-300">
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Social media strategy and management</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Short-form video and brand content</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>A consistent voice and visual direction</li>
-            </ul>
-            <a href="https://baggottsbots.com/book/" class="btn btn-outline mt-auto">Talk presence <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-          </article>
-          <article class="relative flex flex-col border border-gold bg-gold/[.04] p-7" data-aos="fade-up" data-aos-delay="100">
-            <span class="absolute -top-3 left-7 bg-gold px-3 py-1 text-[8px] font-bold uppercase tracking-widest text-ink">Connect the whole engine</span>
-            <p class="eyebrow !text-[9px] text-gold">Get growing</p>
-            <h3 class="mt-4 font-display text-4xl font-bold uppercase">Turn attention into action.</h3>
-            <p class="mt-3 min-h-[60px] text-xs leading-[1.8] text-muted">For businesses ready to connect their content, campaigns, and lead journey.</p>
-            <div class="my-6 border-y border-gold/20 py-5"><p class="text-sm font-semibold">A strategy built around your goals</p><p class="mt-1 text-[10px] text-muted">Ad spend and management scoped separately.</p></div>
-            <ul class="mb-7 space-y-4 text-xs text-stone-300">
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Content and paid social campaigns</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Websites built to convert</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Lead capture and follow-up planning</li>
-            </ul>
-            <a href="https://baggottsbots.com/book/" class="btn btn-gold mt-auto">Talk growth <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-          </article>
-          <article class="flex flex-col border border-white/15 p-7" data-aos="fade-up" data-aos-delay="200">
-            <p class="eyebrow !text-[9px] text-muted">Get your time back</p>
-            <h3 class="mt-4 font-display text-4xl font-bold uppercase">Put AI to work.</h3>
-            <p class="mt-3 min-h-[60px] text-xs leading-[1.8] text-muted">For busy operators who can't be everywhere, answering everything, all the time.</p>
-            <div class="my-6 border-y border-white/10 py-5"><p class="text-sm font-semibold">Automation with a real purpose</p><p class="mt-1 text-[10px] text-muted">Tools and integrations mapped to your workflow.</p></div>
-            <ul class="mb-7 space-y-4 text-xs text-stone-300">
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Business-specific AI chatbots</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Around-the-clock inquiry capture</li>
-              <li class="flex gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Automated follow-up and human handoff</li>
-            </ul>
-            <a href="https://baggottsbots.com/book/" class="btn btn-outline mt-auto">Talk AI <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-          </article>
-        </div>
-        <div id="faq" class="mt-10 grid gap-x-10 md:grid-cols-2">
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">Is BaggottsBOTs a digital marketing agency in Bluffton, SC?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">Yes. BaggottsBOTs Digital Marketing Agency is based in Bluffton, South Carolina, and serves local and growing businesses in Hilton Head Island, Beaufort, Beaufort County, and the wider Lowcountry. We also work with clients online.</p>
-          </details>
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">Do I need every service?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">Nope. We start with your goals and the biggest gap in your current setup. That might mean better video, a new website, a chatbot, or a connected campaign, not everything at once.</p>
-          </details>
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">What happens on the free strategy call?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">We'll talk about your business, your customers, and where marketing feels stuck. Then we'll identify useful next steps and whether working together makes sense. No obligation to buy.</p>
-          </details>
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">Do you offer video production and social media management in Hilton Head Island and Beaufort?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">Yes. Video production, editing, and social media management are core services across Bluffton, Hilton Head Island, and Beaufort, SC. We shoot on location in the Lowcountry and handle the editing, posting, and paid promotion.</p>
-          </details>
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">Will AI replace the human side of my business?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">That's not the goal. AI handles repeat questions and routine follow-up so you can spend more time on people. We plan the voice, boundaries, and human handoff around your business.</p>
-          </details>
-          <details class="border-b border-white/15 py-5">
-            <summary class="flex items-center justify-between gap-5 text-xs font-semibold">How much does digital marketing cost in the Lowcountry?<svg class="icon details-plus h-4 w-4 text-gold"><use href="#i-plus"/></svg></summary>
-            <p class="mt-4 pr-7 text-xs leading-[1.9] text-muted">Most local projects start at $500. Websites start at $750, social media management starts at $1,250 per month plus ad spend, and our All-In plan starts at $3,997 per month. Final pricing is scoped on a free strategy call, and you get a clear proposal before committing.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section id="areas" data-section="service-area" class="py-20 md:py-24">
-      <div class="container-wide grid gap-12 lg:grid-cols-2 lg:gap-20">
-        <div data-aos="fade-up">
-          
-          <h2 class="display text-6xl md:text-7xl"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:20px">05 / Serving Bluffton, Hilton Head Island and Beaufort, SC</span>Local roots.<br><span class="text-gold">Lowcountry reach.</span></h2>
-          <p class="mt-6 max-w-md text-sm leading-[1.9] text-muted">BaggottsBOTs Digital Marketing Agency is based in Bluffton, South Carolina, serving Hilton Head Island, Beaufort, and all of Beaufort County with <a href="#video-production" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">video production</a>, <a href="#social-media" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">social media management</a>, <a href="#paid-social" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">paid social ads</a>, and <a href="#ai-automation" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold">AI automation</a>. We also work with clients across South Carolina and online.</p>
-          <a href="https://baggottsbots.com/book/" class="mt-7 inline-flex items-center gap-5 text-xs font-bold text-gold">Book a free local strategy call <svg class="icon h-4 w-4"><use href="#i-up-right"/></svg></a>
-        </div>
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          <article id="bluffton" class="area-card" data-aos="fade-up">
-            <span class="eyebrow block !text-[8px] text-gold">Bluffton, SC</span>
-            <h3 class="mt-2 font-display text-2xl font-bold uppercase leading-tight">Digital marketing agency in Bluffton</h3>
-            <p class="mt-2 text-xs leading-[1.8] text-muted">Home base. <a href="#social-media">Social media management</a>, <a href="#video-production">video production</a>, and <a href="#ai-automation">AI automation</a> for Bluffton businesses, from Old Town to Buckwalter. See our <a href="https://baggottsbots.com/marketing-company-bluffton-sc/">marketing company in Bluffton</a> and <a href="https://baggottsbots.com/advertising-company-bluffton-sc/">advertising company in Bluffton</a> pages.</p>
-          </article>
-          <article id="hilton-head" class="area-card" data-aos="fade-up" data-aos-delay="100">
-            <span class="eyebrow block !text-[8px] text-gold">Hilton Head Island, SC</span>
-            <h3 class="mt-2 font-display text-2xl font-bold uppercase leading-tight">Video production and social media on Hilton Head Island</h3>
-            <p class="mt-2 text-xs leading-[1.8] text-muted">On-location <a href="#video-production">video</a>, <a href="#social-media">social content</a>, and <a href="#paid-social">paid ads</a> for restaurants, real estate, hospitality, and island businesses. See our <a href="https://baggottsbots.com/marketing-company-hilton-head-island-sc/">marketing company on Hilton Head Island</a> and <a href="https://baggottsbots.com/advertising-company-hilton-head-island-sc/">advertising company on Hilton Head Island</a> pages.</p>
-          </article>
-          <article id="beaufort" class="area-card" data-aos="fade-up" data-aos-delay="200">
-            <span class="eyebrow block !text-[8px] text-gold">Beaufort, SC</span>
-            <h3 class="mt-2 font-display text-2xl font-bold uppercase leading-tight">Web design and lead follow-up in Beaufort</h3>
-            <p class="mt-2 text-xs leading-[1.8] text-muted"><a href="https://baggottsbots.com/services/website-design/">Website design</a>, <a href="#paid-social">paid social campaigns</a>, and <a href="#ai-automation">AI chatbots</a> that follow up with every Beaufort lead.</p>
-          </article>
-          <article id="beaufort-county" class="area-card" data-aos="fade-up" data-aos-delay="300">
-            <span class="eyebrow block !text-[8px] text-gold">Beaufort County and the Lowcountry</span>
-            <h3 class="mt-2 font-display text-2xl font-bold uppercase leading-tight">Full-stack growth systems across the Lowcountry</h3>
-            <p class="mt-2 text-xs leading-[1.8] text-muted">Content, ads, pages, and automation working together for growing businesses in Okatie, Sun City, Port Royal, Lady's Island, and beyond.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="strategy" data-section="cta" class="noise relative overflow-hidden py-20 md:py-28" style="background: radial-gradient(ellipse at top right, #8A2BFF22, transparent 60%), radial-gradient(ellipse at bottom left, #2D5BFF1f, transparent 60%);">
-      <div class="container-wide grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-20">
-        <div data-aos="fade-up">
-          
-          <h2 class="display text-7xl md:text-[96px]"><span class="eyebrow text-gold" style="display:block;font-family:'DM Sans',sans-serif;font-size:12px;line-height:1.5;letter-spacing:.2em;font-weight:700;margin-bottom:24px">06 / Book a free marketing strategy call</span>Good business.<br>Meet <span class="text-gold">better<br>marketing.</span></h2>
-          <p class="mt-7 max-w-sm text-sm leading-[1.9] text-muted">Tell us where you are. Tell us where you want to go. We'll bring the ideas, the tools, and an honest take on what comes next.</p>
-          <div class="my-8 space-y-3 text-xs text-stone-300">
-            <p class="flex items-center gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>A real conversation about your business</p>
-            <p class="flex items-center gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Actionable ideas, not a generic pitch deck</p>
-            <p class="flex items-center gap-3"><svg class="icon h-4 w-4 text-gold"><use href="#i-check"/></svg>Free. No pressure. No obligation.</p>
-          </div>
-          <div class="flex items-center gap-3 border-t border-white/10 pt-6">
-            <svg class="icon h-5 w-5 text-gold"><use href="#i-pin"/></svg>
-            <span class="text-[10px] text-muted">Built for Bluffton, Beaufort, and Hilton Head Island. Ready for what's next.</span>
-          </div>
-        </div>
-        <div class="form-shell" data-aos="fade-up" data-aos-delay="100">
-          <p class="font-display text-4xl font-semibold uppercase">Let's talk about your business<span class="text-gold">.</span></p>
-          <p class="mb-6 mt-3 text-xs leading-relaxed text-muted">Leave a few details. We'll follow up to arrange your free strategy call.</p>
-          <script src="https://paymegpt.com/forms-embed.js" data-form="6neu8e0j" data-theme="dark" data-accent="#FF00D4" data-accent2="#8A2BFF" data-transparent="1" data-flat="1" data-field="transparent" data-text="#f2f0e8" data-gradient="0" async></script>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer data-section="footer" class="overflow-hidden border-t border-white/10 bg-[#0d0d0c] pb-7 pt-12">
-    <div class="container-wide">
-      <div class="flex flex-col justify-between gap-8 sm:flex-row sm:items-start">
-        <div>
-          <a href="#home" class="font-display text-3xl font-bold uppercase">BaggottsBOTs<span class="text-gold">.</span></a>
-          <p class="mt-3 text-xs text-muted">Digital marketing agency in Bluffton, South Carolina.</p>
-          <p class="mt-2 text-xs text-muted">Video production, social media, paid ads, web design, and AI automation.</p>
-          <p class="mt-2 text-xs text-muted">Founded by Ryan Baggott, the Chatbot King.</p>
-          <p class="mt-2 text-xs text-muted">A property of Tap The Table LLC.</p>
-          <p class="mt-2 text-xs text-muted"><a href="tel:+18435051657" class="hover:text-gold">+1 843-505-1657</a></p>
-          <p class="mt-2 text-xs text-muted"><a href="mailto:ryan@baggottsbots.com" class="hover:text-gold">ryan@baggottsbots.com</a></p>
-        </div>
-        <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-7 gap-y-4 text-[11px]">
-          <a class="text-muted hover:text-gold" href="#services">Services</a>
-          <a class="text-muted hover:text-gold" href="https://baggottsbots.com/pricing/">Pricing</a>
-          <a class="text-muted hover:text-gold" href="#areas">Where we work</a>
-          <a class="text-muted hover:text-gold" href="#video-production">Video production</a>
-          <a class="text-muted hover:text-gold" href="#social-media">Social media</a>
-          <a class="text-muted hover:text-gold" href="https://baggottsbots.com/about/">About Ryan</a>
-          <a class="text-muted hover:text-gold" href="#proof">The receipts</a>
-          <a class="text-muted hover:text-gold" href="#faq">FAQ</a>
-          <a class="text-muted hover:text-gold" href="https://baggottsbots.com/blog/">Blog</a>
-          <a class="text-muted hover:text-gold" href="https://baggottsbots.com/contact/">Contact</a>
-          <a class="font-bold text-gold" href="https://baggottsbots.com/book/">Let's talk <svg class="icon inline-block h-3.5 w-3.5" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-        </nav>
-        <div class="flex items-center gap-3"><a href="https://www.facebook.com/BaggottsBots" target="_blank" rel="noopener" aria-label="BaggottsBOTs on Facebook" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-muted transition hover:border-gold hover:text-gold"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.youtube.com/@baggottsbotsdigitalmarketi9524" target="_blank" rel="noopener" aria-label="BaggottsBOTs on YouTube" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-muted transition hover:border-gold hover:text-gold"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://x.com/baggottsbots" target="_blank" rel="noopener" aria-label="BaggottsBOTs on X" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-muted transition hover:border-gold hover:text-gold"><svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
-      </div>
-      <div class="footer-wordmark mt-14 select-none font-display font-extrabold uppercase" aria-hidden="true"><span class="wm-word"><span class="wm-line">Marketing</span><span class="wm-fill">Marketing</span></span><span class="wm-word"><span class="wm-line">that</span><span class="wm-fill">that</span></span><span class="wm-word"><span class="wm-line">hits</span><span class="wm-fill">hits</span></span><span class="wm-word wm-hot"><span class="wm-line">different.</span><span class="wm-fill">different.</span></span></div>
-      <div class="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-[9px] text-muted sm:flex-row">
-        <p>© 2026 BaggottsBOTs Digital Marketing Agency. All rights reserved.</p>
-        <p class="pr-16">Serving <a class="hover:text-gold" href="#bluffton">Bluffton</a>, <a class="hover:text-gold" href="#hilton-head">Hilton Head Island</a>, <a class="hover:text-gold" href="#beaufort">Beaufort</a>, and <a class="hover:text-gold" href="#beaufort-county">Beaufort County, SC</a>.</p>
-      </div>
+    <div class="lock sl" id="stepsLock">
+      <article class="st"><h2>Get seen.</h2><p class="lg mu">Websites, SEO, video and social built to show up when Bluffton and Hilton Head Island customers go looking.</p></article>
+      <article class="st"><h2>Get the lead.</h2><p class="lg mu">Google Ads and paid social send the right people to one obvious next step.</p></article>
+      <article class="st"><h2>Never leave them on read.</h2><p class="lg mu">AI agents answer, capture and follow up around the clock, then hand off to a human.</p></article>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <!-- GSAP + ScrollTrigger -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script>
-    (function () {
-      var root = document.documentElement;
-      function revealAll() { root.classList.remove('anim-pending'); }
+<section class="q" id="q">
+  <div class="qc" data-up>
+    <span class="qi"><svg class="i" style="width:18px;height:18px"><use href="#up"/></svg></span>
+    <h2 class="h4">Your business sleeps. Your marketing shouldn't.</h2>
+    <a class="btn b-g" href="https://baggottsbots.com/book/">Book a free strategy call<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a>
+  </div>
+</section>
 
-      if (!window.gsap || !window.ScrollTrigger) { revealAll(); return; }
-      gsap.registerPlugin(ScrollTrigger);
+<div class="light" id="light">
+<section class="sec wrap" id="reviews">
+  <div class="hl"></div>
+  <div class="cl">
+    <div class="cl-a"><h2 class="h3" data-fl>4.9 stars from over 50 Google reviews.</h2></div>
+    <figure class="cl-v"><img data-par loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/ec63a183e9bbc41e.jpg" alt="Ryan Baggott of BaggottsBOTs on a marina boardwalk on Hilton Head Island, SC, with a red and white striped lighthouse behind him"></figure>
+    <div class="cl-b"><h2 class="h3" data-fl>Nearly twice as many as the other top-ranked Bluffton agencies.</h2><p class="sm mu" data-up>Big-agency energy with local-business focus. Based in Bluffton, serving Hilton Head Island and Beaufort County.</p></div>
+  </div>
+  <div class="hl"></div>
+</section>
 
-      // Un-hide first, then GSAP immediately sets start states in the same frame (no flash)
-      revealAll();
+<section id="proof" style="padding-bottom:var(--sec)">
+  <div class="wrap sto-h"><span class="eb" data-up>The receipts</span><h2 class="h2" data-fl>Built in public. Not on promises.</h2></div>
+  <div class="car" id="car" tabindex="0" aria-label="Proof stories" data-up="kids">
+    <article class="sc"><div class="sc-h"><h3 class="h4">"Best Use of Social Media"</h3><p class="sm">SERG Restaurant Group was named Best Use of Social Media in the Lowcountry by food writer Jesse Blanco. Ryan directed its digital marketing.</p></div><dl class="sc-s"><div><dt>2019</dt><dd>Foodie Awards</dd></div><div><dt>SERG</dt><dd>Restaurant group</dd></div><div><dt>HHI</dt><dd>Hilton Head Island</dd></div></dl><div class="sc-m wide"><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/917e8841f1962bed.png" alt="SERG Restaurant Group logo beside the Eat It and Like It 2019 Foodie Awards trophy"></div></article>
+    <article class="sc"><div class="sc-h"><h3 class="h4">Six election wins</h3><p class="sm">From a 2022 sheriff re-election to five winning candidates in 2026: websites, video, paid social and AI follow-up that moved voters.</p></div><dl class="sc-s"><div><dt>6</dt><dd>Beaufort County wins</dd></div><div><dt>2022</dt><dd>Winning since</dd></div><div><dt>5</dt><dd>Winners in 2026</dd></div></dl><div class="sc-m full"><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/884c7a6bc56430f5.png" alt="WinVotes.ai 6 wins graphic: Sheriff, County Council and Beaufort Board of Education"></div></article>
+    <article class="sc"><div class="sc-h"><h3 class="h4">Honored by OpenAI</h3><p class="sm">Ryan's platform Chatbot Builder AI passed 10 billion tokens on OpenAI, and went on to process 55.3 billion in 2024. We build the tools we use for you.</p></div><dl class="sc-s"><div><dt>10B+</dt><dd>Tokens on OpenAI</dd></div><div><dt>55.3B</dt><dd>Tokens in 2024</dd></div><div><dt>15B</dt><dd>Tokens in Dec 2024</dd></div></dl><div class="sc-m plaque"><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/a39c7b19ccbe4286.png" alt="OpenAI plaque honoring Tap The Table for passing 10 billion tokens"></div></article>
+    <article class="sc"><div class="sc-h"><h3 class="h4">17 G2 awards</h3><p class="sm">Chatbot Builder AI, built by Ryan, earned 17 G2 badges, ranked #1 for ease of use and holds 52 five-star reviews out of 53.</p><a class="sc-l" href="https://baggottsbots.com/blog/chatbot-builder-ai-g2-awards/">Read the full story</a></div><dl class="sc-s"><div><dt>17</dt><dd>G2 awards, Winter 2025</dd></div><div><dt>#1</dt><dd>Easiest to use, 2024</dd></div><div><dt>10/10</dt><dd>Support score, 2026</dd></div></dl><div class="sc-m wide"><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/6a4d3b4ed4617973.png" alt="Chatbot Builder AI logo beside a G2 17 Awards 2024 to 2026 badge"></div></article>
+  </div>
+  <div class="wrap">
+    <div class="car-c"><div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div><div class="arrs"><button id="cp" aria-label="Previous story"><svg class="i" style="transform:rotate(180deg)"><use href="#ar"/></svg></button><button id="cn" aria-label="Next story"><svg class="i"><use href="#ar"/></svg></button></div></div>
+    <div class="car-f"><span class="mu">Inspired by these stories?</span><a class="btn b-l" href="https://baggottsbots.com/book/">Book a free call<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></div>
+  </div>
+</section>
 
-      var mm = gsap.matchMedia();
+<section class="wrap" id="numbers">
+  <div class="me">
+    <div data-up><span class="eb">Marketing Lowcountry businesses since</span><p class="n">2019</p><p class="sm mu">Bluffton, Hilton Head Island and Beaufort</p></div>
+    <div data-up><span class="eb">Election wins</span><p class="n"><span data-count="6">6</span></p><p class="sm mu">since 2022</p></div>
+    <div data-up><span class="eb">Tokens on OpenAI</span><p class="n"><span data-count="10">10</span>B+</p><p class="sm mu">honored by OpenAI</p></div>
+    <div data-up><span class="eb">G2 awards</span><p class="n"><span data-count="17">17</span></p><p class="sm mu">Chatbot Builder AI, 2024 to 2026</p></div>
+  </div>
+  <div class="hl"></div>
+</section>
 
-      mm.add('(prefers-reduced-motion: no-preference)', function () {
-
-        /* ---------- SCROLL PROGRESS BAR ---------- */
-        gsap.to('.scroll-progress', {
-          scaleX: 1, ease: 'none',
-          scrollTrigger: { start: 0, end: 'max', scrub: .3 }
-        });
-
-        /* ---------- HERO INTRO ---------- */
-        var heroCopy = gsap.utils.toArray('#home .hero-grid > div:first-child > [data-hero]');
-        var floatCards = gsap.utils.toArray('.hero-art .float-card');
-
-        // Hand centering to GSAP so transforms don't fight the CSS translateX(-50%)
-        gsap.set('.hero-art .orbit', { xPercent: -50, x: 0 });
-        gsap.set('.hero-monogram', { xPercent: -50, x: 0, rotation: -8 });
-
-        var tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-        heroCopy.forEach(function (el) { el.classList.add('gsap-anim'); });
-        tl.fromTo(heroCopy, { autoAlpha: 0, y: 70 }, { autoAlpha: 1, y: 0, duration: 1.1, stagger: { each: .14, onComplete: function () { gsap.set(this.targets()[0], { clearProps: 'transform' }); this.targets()[0].classList.remove('gsap-anim'); } } })
-          .from('.hero-art .orbit', { autoAlpha: 0, scale: .5, rotation: -40, duration: 1.5 }, .1)
-          .fromTo('.hero-monogram',
-            { autoAlpha: 0, y: 70, clipPath: 'inset(100% -30% -30% -30%)' },
-            { autoAlpha: 1, y: 0, clipPath: 'inset(-30% -30% -30% -30%)', duration: 1.3,
-              onComplete: function () { gsap.set('.hero-monogram', { clearProps: 'clipPath' }); } }, .25)
-          .from('.hero-crown', { autoAlpha: 0, y: -50, rotation: 25, duration: .9, ease: 'back.out(2)' }, .7)
-          .from(floatCards, { autoAlpha: 0, y: 100, scale: .85, duration: 1.1, stagger: .2 }, .6)
-          .from('.growth-bars span', { scaleY: 0, transformOrigin: 'bottom', duration: .7, stagger: .08, ease: 'back.out(1.8)' }, 1)
-          .from('.hero-247', { autoAlpha: 0, x: -70, duration: .9 }, 1.05)
-          .from('.hero-star', { autoAlpha: 0, scale: 0, rotation: -180, duration: .9, ease: 'back.out(2)' }, 1.1)
-          .from('.hero-tagline', { autoAlpha: 0, y: 12, duration: .7 }, 1.2);
-
-        // Ambient loops (delayed so they start after the intro hands off)
-        gsap.to('.hero-art .orbit', { rotation: '+=360', duration: 40, ease: 'none', repeat: -1, delay: 1.7 });
-        gsap.to('.hero-star', { rotation: '+=360', duration: 14, ease: 'none', repeat: -1, delay: 2.1 });
-        floatCards.forEach(function (card, i) {
-          gsap.to(card, { y: '-=16', rotation: '+=1.5', duration: 2.6 + i * .5, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.8 + i * .3 });
-        });
-
-        // Hero parallax: monogram sinks and cards drift as you scroll away
-        gsap.to('.hero-monogram', {
-          yPercent: 18, ease: 'none',
-          scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: .6 }
-        });
-        floatCards.forEach(function (card, i) {
-          gsap.to(card, {
-            yPercent: i % 2 ? -14 : -24, ease: 'none',
-            scrollTrigger: { trigger: '#home', start: 'top top', end: 'bottom top', scrub: .6 }
-          });
-        });
-
-        /* ---------- SCROLL REVEALS (uses existing data-aos / data-aos-delay attributes) ---------- */
-        gsap.utils.toArray('[data-aos]').forEach(function (el) {
-          var type = el.getAttribute('data-aos');
-          var delay = (parseInt(el.getAttribute('data-aos-delay'), 10) || 0) / 1000;
-          var from = { autoAlpha: 0, y: 80 };
-          if (type === 'fade-right') { from = { autoAlpha: 0, x: -90 }; }
-          if (el.tagName === 'ARTICLE') { from.scale = .94; }
-
-          el.classList.add('gsap-anim'); // disable CSS transitions while GSAP animates
-          gsap.fromTo(el, from, {
-            autoAlpha: 1, x: 0, y: 0, scale: 1,
-            duration: 1.2, delay: delay, ease: 'expo.out',
-            scrollTrigger: { trigger: el, start: 'top 92%', once: true },
-            onComplete: function () {
-              gsap.set(el, { clearProps: 'transform,opacity,visibility' });
-              el.classList.remove('gsap-anim'); // restore hover transitions
-            }
-          });
-        });
-
-        /* ---------- COUNT-UP STATS ---------- */
-        gsap.utils.toArray('[data-count]').forEach(function (el) {
-          var end = parseFloat(el.getAttribute('data-count')) || 0;
-          var obj = { v: 0 };
-          el.textContent = '0';
-          gsap.to(obj, {
-            v: end, duration: 1.8, ease: 'power3.out',
-            scrollTrigger: { trigger: el, start: 'top 92%', once: true },
-            onUpdate: function () { el.textContent = Math.round(obj.v); }
-          });
-        });
-
-        /* ---------- PORTRAIT REVEAL ---------- */
-        gsap.fromTo('.portrait-frame',
-          { clipPath: 'inset(100% 0 0 0)' },
-          { clipPath: 'inset(0% 0 0 0)', duration: 1.4, ease: 'expo.out',
-            scrollTrigger: { trigger: '#about', start: 'top 70%', once: true },
-            onComplete: function () { gsap.set('.portrait-frame', { clearProps: 'clipPath' }); } });
-        gsap.fromTo('.portrait',
-          { scale: 1.18, y: 50 },
-          { scale: 1, y: 0, duration: 1.8, ease: 'expo.out',
-            scrollTrigger: { trigger: '#about', start: 'top 70%', once: true } });
-        gsap.from('.about-badge', {
-          autoAlpha: 0, scale: 0, rotation: 12, duration: .9, delay: .6, ease: 'back.out(2)',
-          scrollTrigger: { trigger: '#about', start: 'top 70%', once: true }
-        });
-
-        /* ---------- FOOTER WORDMARK: rises in, sketch then fill, reverses on scroll up ---------- */
-        var wmTl = gsap.timeline({
-          scrollTrigger: { trigger: '.footer-wordmark', start: 'top bottom', end: function () { var w = document.querySelector('.footer-wordmark'); var avail = document.documentElement.scrollHeight - (w.getBoundingClientRect().top + window.pageYOffset); return '+=' + Math.max(80, Math.round(avail * 0.55)); }, invalidateOnRefresh: true, scrub: .6 }
-        });
-        wmTl.fromTo('.wm-word', { yPercent: 70, autoAlpha: 0, rotation: 3 },
-                  { yPercent: 0, autoAlpha: 1, rotation: 0, ease: 'power3.out', stagger: .18, duration: .6 }, 0)
-            .fromTo('.wm-fill', { clipPath: 'inset(0 100% 0 0)' },
-                  { clipPath: 'inset(0 0% 0 0)', ease: 'none', stagger: .18, duration: .7 }, .35);
-      });
-
-      // Recalculate trigger positions once Tailwind, fonts, images and the form embed settle
-      window.addEventListener('load', function () { ScrollTrigger.refresh(); });
-      if ('ResizeObserver' in window) {
-        var t;
-        new ResizeObserver(function () {
-          clearTimeout(t);
-          t = setTimeout(function () { ScrollTrigger.refresh(); }, 200);
-        }).observe(document.body);
-      }
-    })();
-
-    const menuToggle = document.getElementById('menu-toggle');
-    const mobileMenu = document.getElementById('mobile-menu');
-    menuToggle.addEventListener('click', () => {
-      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
-      menuToggle.setAttribute('aria-expanded', String(!expanded));
-      menuToggle.setAttribute('aria-label', expanded ? 'Open menu' : 'Close menu');
-      mobileMenu.hidden = expanded;
-    });
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.hidden = true;
-        menuToggle.setAttribute('aria-expanded', 'false');
-        menuToggle.setAttribute('aria-label', 'Open menu');
-      });
-    });
-
-    if ('IntersectionObserver' in window) {
-      const navLinks = [...document.querySelectorAll('.nav-link')];
-      const sectionObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          navLinks.forEach(link => {
-            if (link.getAttribute('href') === '#' + entry.target.id) {
-              link.setAttribute('aria-current', 'location');
-            } else {
-              link.removeAttribute('aria-current');
-            }
-          });
-        });
-      }, { rootMargin: '-15% 0px -55% 0px', threshold: 0 });
-      document.querySelectorAll('main section[id]').forEach(section => sectionObserver.observe(section));
-    }
-  </script>
-
-  <script src="https://paymegpt.com/widget.js" data-widget="92916885" async></script>
-<div class="bb-back" id="bbBack"></div>
-<div class="bb-pop" id="bbPop" role="dialog" aria-modal="true" aria-label="Chat with the BaggottsBOTs assistant" aria-hidden="true">
-  <div class="bb-phone"><div class="bb-screen">
-    <div class="bb-island"></div><div class="bb-glow"></div>
-    <div class="bb-status"><span>9:41</span><span>5G</span></div>
-    <button class="bb-close" id="bbClose" aria-label="Close">&times;</button>
-    <div class="bb-head">
-      <img class="bb-logo" src="https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg" alt="">
-      <div><div class="bb-name">BaggottsBOTs<span>.</span></div><div class="bb-sub">AI ASSISTANT &middot; ONLINE</div></div>
-    </div>
-    <div class="bb-body"><div class="bb-bubble">Hey, I'm the BaggottsBOTs assistant. Want a <b>free strategy call</b> for your Bluffton or Hilton Head business? Text or call and I'll get you on Ryan's calendar.</div></div>
-    <div class="bb-btns">
-      <a class="bb-btn bb-btn-text" href="sms:+18449603097?&amp;body=Hi%2C%20I%27d%20like%20a%20free%20strategy%20call" aria-label="Text the BaggottsBOTs assistant"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Text us now</a>
-      <a class="bb-btn bb-btn-call" href="tel:+18449603097" aria-label="Call the BaggottsBOTs assistant"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call +1 844-960-3097</a>
-      <p class="bb-fine">Replies are from our AI assistant.</p>
-    </div>
-    <div class="bb-home"></div>
+<section class="sec" id="services">
+  <div class="wrap"><span class="eb" data-up>Digital marketing services in Bluffton, SC</span></div>
+  <div class="sv-m" aria-hidden="true"><div class="sv-t" id="svT">
+    <span>Websites,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794957553675-d94f724bf5360963.png" alt=""><span>SEO,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794959592350-d8fdd9b16844309d.png" alt=""><span>Social,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794957590399-93fc52fb9090f1ac.png" alt=""><span>Video,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794957656998-601a84d20efd4806.png" alt=""><span>Google Ads,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794957570931-03070f4cbb05c13e.png" alt=""><span>AI agents,</span><img loading="lazy" src="https://paymegpt.com/objects/generated-images/2/1794959475401-d9a372354012708a.png" alt="">
   </div></div>
+  <div class="wrap sv-b">
+    <h2 class="h3" data-fl>A connected marketing engine. Not random posts and crossed fingers.</h2>
+    <div class="pills" data-up="kids">
+      <a href="https://baggottsbots.com/services/website-design/">Website design and SEO</a>
+      <a href="https://baggottsbots.com/services/social-media-management/">Social media management</a>
+      <a href="https://baggottsbots.com/services/video-production/">Video production</a>
+      <a href="https://baggottsbots.com/services/google-ads-management/">Google Ads</a>
+      <a href="https://baggottsbots.com/services/ai-agents-chatbots/">AI agents and chatbots</a>
+      <a href="https://baggottsbots.com/services/email-marketing/">Email marketing</a>
+      <a href="https://baggottsbots.com/services/ai-training-workshops/">AI training and workshops</a>
+      <a href="https://baggottsbots.com/services/custom-software-development/">Custom software development</a>
+      <a class="btn b-k" href="https://baggottsbots.com/services/">Explore all services<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a>
+    </div>
+    <p class="feat sm mu" data-up>As featured in <a href="https://www.pmq.com/pmq-live-marketing-masters-ryan-baggott-on-chatbots-as-the-future-of-pizza-marketing/" target="_blank" rel="noopener">PMQ Pizza Magazine</a>, The Southender, <a href="https://voyagesavannah.com/interview/community-highlights-meet-ryan-baggott-of-baggottsbots-digital-marketing-agency/" target="_blank" rel="noopener">Voyage Savannah</a>, Eat It and Like It and <a href="https://www.g2.com/products/chatbot-builder-ai/reviews" target="_blank" rel="noopener">G2</a>. Honored by OpenAI.</p>
+  </div>
+</section>
+
+<section class="wrap" id="about" style="padding-bottom:var(--sec)">
+  <div class="hl"></div>
+  <div class="fo">
+    <div><span class="eb" data-up>Meet the founder of our Bluffton marketing agency</span><div class="fo-p" data-up><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/475385443743ce57.png" alt="Ryan Baggott, founder of BaggottsBOTs Digital Marketing Agency in Bluffton, South Carolina"></div></div>
+    <div>
+      <h2 class="h2" data-fl>I didn't jump on the AI wave. I built the boat.</h2>
+      <div class="fo-t" data-up="kids">
+        <p>Known in the AI community as the Chatbot King, our founder Ryan Baggott went all-in on automation long before it became everyone's favorite buzzword.</p>
+        <p>He runs a no-code chatbot platform ranked #1 Easiest To Use in G2's Spring 2024 report, created PayMeGPT to help people build and monetize AI agents, and has reached 300,000 YouTube views by showing the work.</p>
+        <p>Live builds. Unfiltered AMAs. Real systems. Now that same builder mindset is helping <a href="#areas" style="color:inherit;text-decoration:underline;text-decoration-color:#FF00D4;text-underline-offset:4px">Bluffton, Beaufort, and Hilton Head Island businesses</a> connect great marketing with the technology to follow through.</p>
+        <p class="h4">Less "look what AI can do." More "look what it can do for you."</p>
+        <div class="row"><a class="btn b-k" href="https://baggottsbots.com/book/">Put a builder in your corner<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a><a class="btn b-l" href="https://baggottsbots.com/about/">Read Ryan's full story</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="packages" style="padding-bottom:var(--sec)">
+  <div class="hl" style="margin-bottom:clamp(26px,4vw,56px)"></div>
+  <div class="ph"><div><span class="eb" data-up>Custom marketing plans for local businesses</span><h2 class="h2" data-fl>No cookie-cutter growth plans.</h2></div><p class="mu" data-up>Start with the conversation, not a checkout. We'll recommend a scope and a custom price based on what your business actually needs.</p></div>
+  <div class="pl3" data-up="kids">
+    <article><span class="sm mu">Get seen</span><h3 class="h4">Build your presence.</h3><p class="mu">For local businesses ready to look the part and show up consistently.</p><ul><li>Social media strategy and management</li><li>Short-form video and brand content</li><li>A consistent voice and visual direction</li></ul><a class="btn b-l" href="https://baggottsbots.com/book/">Talk presence<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></article>
+    <article><span class="sm mu">Get growing</span><h3 class="h4">Turn attention into action.</h3><p class="mu">For businesses ready to connect their content, campaigns and lead journey.</p><ul><li>Content and paid social campaigns</li><li>Websites built to convert</li><li>Lead capture and follow-up planning</li></ul><a class="btn b-k" href="https://baggottsbots.com/book/">Talk growth<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></article>
+    <article><span class="sm mu">Get your time back</span><h3 class="h4">Put AI to work.</h3><p class="mu">For busy operators who can't be everywhere, answering everything, all the time.</p><ul><li>Business-specific AI chatbots</li><li>Around-the-clock inquiry capture</li><li>Automated follow-up and human handoff</li></ul><a class="btn b-l" href="https://baggottsbots.com/book/">Talk AI<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></article>
+  </div>
+  <p class="sm mu" style="margin-top:20px">Most local projects start at $500. <a href="https://baggottsbots.com/pricing/">See pricing</a></p>
+</section>
+
+<section class="wrap" id="faq" style="padding-bottom:var(--sec)">
+  <div class="hl" style="margin-bottom:clamp(26px,4vw,56px)"></div>
+  <div class="fq-g">
+    <div><h2 class="h2" data-fl>Most asked questions.</h2><div class="fq-top"><span class="sm mu">Showing 6 questions</span><a class="btn b-l" href="https://baggottsbots.com/contact/">Ask us anything<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></div></div>
+    <div data-up="kids">
+      <div class="fq"><button aria-expanded="false">Is BaggottsBOTs a digital marketing agency in Bluffton, SC?<i></i></button><div class="fq-a"><p>Yes. BaggottsBOTs Digital Marketing Agency is based in Bluffton, South Carolina, and serves local and growing businesses in Hilton Head Island, Beaufort, Beaufort County, and the wider Lowcountry. We also work with clients online.</p></div></div>
+      <div class="fq"><button aria-expanded="false">Do I need every service?<i></i></button><div class="fq-a"><p>Nope. We start with your goals and the biggest gap in your current setup. That might mean better video, a new website, a chatbot, or a connected campaign, not everything at once.</p></div></div>
+      <div class="fq"><button aria-expanded="false">What happens on the free strategy call?<i></i></button><div class="fq-a"><p>We'll talk about your business, your customers, and where marketing feels stuck. Then we'll identify useful next steps and whether working together makes sense. No obligation to buy.</p></div></div>
+      <div class="fq"><button aria-expanded="false">Do you offer video production and social media management in Hilton Head Island and Beaufort?<i></i></button><div class="fq-a"><p>Yes. Video production, editing, and social media management are core services across Bluffton, Hilton Head Island, and Beaufort, SC. We shoot on location in the Lowcountry and handle the editing, posting, and paid promotion.</p></div></div>
+      <div class="fq"><button aria-expanded="false">Will AI replace the human side of my business?<i></i></button><div class="fq-a"><p>That's not the goal. AI handles repeat questions and routine follow-up so you can spend more time on people. We plan the voice, boundaries, and human handoff around your business.</p></div></div>
+      <div class="fq"><button aria-expanded="false">How much does digital marketing cost in the Lowcountry?<i></i></button><div class="fq-a"><p>Most local projects start at $500. Websites start at $750, social media management starts at $1,250 per month plus ad spend, and our All-In plan starts at $3,997 per month. Final pricing is scoped on a free strategy call, and you get a clear proposal before committing.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="areas" style="padding-bottom:var(--sec)">
+  <span class="eb" data-up>Serving Bluffton, Hilton Head Island and Beaufort, SC</span>
+  <h2 class="h2" data-fl style="margin:18px 0 clamp(28px,4vw,56px)">Local roots. Lowcountry reach.</h2>
+  <div class="ar4" data-up="kids">
+    <article id="bluffton"><span class="sm mu">Bluffton, SC</span><h3 class="h4">Digital marketing agency in Bluffton</h3><p>Home base. Social media management, video production and AI automation for Bluffton businesses, from Old Town to Buckwalter. See our <a href="https://baggottsbots.com/marketing-company-bluffton-sc/">marketing company in Bluffton</a> and <a href="https://baggottsbots.com/advertising-company-bluffton-sc/">advertising company in Bluffton</a> pages.</p></article>
+    <article id="hilton-head"><span class="sm mu">Hilton Head Island, SC</span><h3 class="h4">Video production and social media on Hilton Head Island</h3><p>On-location video, social content and paid ads for restaurants, real estate, hospitality and island businesses. See our <a href="https://baggottsbots.com/marketing-company-hilton-head-island-sc/">marketing company on Hilton Head Island</a> and <a href="https://baggottsbots.com/advertising-company-hilton-head-island-sc/">advertising company on Hilton Head Island</a> pages.</p></article>
+    <article id="beaufort"><span class="sm mu">Beaufort, SC</span><h3 class="h4">Web design and lead follow-up in Beaufort</h3><p><a href="https://baggottsbots.com/services/website-design/">Website design</a>, paid social campaigns and AI chatbots that follow up with every Beaufort lead.</p></article>
+    <article id="beaufort-county"><span class="sm mu">Beaufort County and the Lowcountry</span><h3 class="h4">Full-stack growth systems across the Lowcountry</h3><p>Content, ads, websites and automation working together for growing businesses in Okatie, Sun City, Port Royal, Lady's Island and beyond.</p></article>
+  </div>
+</section>
 </div>
 
+<section class="end" id="strategy">
+  <div class="end-t"><h2 class="h2" data-fl>Good business. Meet better marketing.</h2><a class="btn b-g" href="https://baggottsbots.com/book/" data-up>Book a free strategy call<span class="arr"><svg class="i"><use href="#ar"/></svg></span></a></div>
+  <div class="end-i"><img id="endImg" loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/2630d5b58ace4e64.jpg" alt="Ryan Baggott filming a video on a Lowcountry salt marsh at sunset near Bluffton, South Carolina"></div>
+  <div class="fm"><div class="fm-c" data-up>
+    <p class="h4">Let's talk about your business.</p>
+    <p class="sm mu">Leave a few details. We'll follow up to arrange your free strategy call.</p>
+    <script src="https://paymegpt.com/forms-embed.js" data-form="6neu8e0j" data-theme="dark" data-accent="#FF00D4" data-accent2="#8A2BFF" data-transparent="1" data-flat="1" data-field="transparent" data-text="#f2f0e8" data-gradient="0" async></script>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="ft">
+    <div class="ft-b">
+      <a class="flg" href="#home"><img loading="lazy" src="https://paymegpt.com/objects/quick-uploads/2/4fcf8a92e5adf736.jpg" alt="BaggottsBOTs logo" width="40" height="40">BaggottsBOTs</a>
+      <p class="sm mu">Digital marketing agency in Bluffton, South Carolina. Video production, social media, paid ads, web design and AI automation.</p>
+      <p class="sm mu">Founded by Ryan Baggott, the Chatbot King. A property of Tap The Table LLC.</p>
+      <div class="soc"><a href="https://www.facebook.com/BaggottsBots" target="_blank" rel="noopener" aria-label="BaggottsBOTs on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.youtube.com/@baggottsbotsdigitalmarketi9524" target="_blank" rel="noopener" aria-label="BaggottsBOTs on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://x.com/baggottsbots" target="_blank" rel="noopener" aria-label="BaggottsBOTs on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div>
+    </div>
+    <div class="fn"><h4>Company</h4><a href="https://baggottsbots.com/services/">Services</a><a href="https://baggottsbots.com/pricing/">Pricing</a><a href="https://baggottsbots.com/about/">About Ryan</a><a href="https://baggottsbots.com/blog/">Blog</a></div>
+    <div class="fn"><h4>Services</h4><a href="https://baggottsbots.com/services/website-design/">Websites and SEO</a><a href="https://baggottsbots.com/services/social-media-management/">Social media</a><a href="https://baggottsbots.com/services/video-production/">Video production</a><a href="https://baggottsbots.com/services/ai-agents-chatbots/">AI agents</a></div>
+    <div class="fn"><h4>Get in touch</h4><a href="tel:+18435051657">+1 843-505-1657</a><a href="mailto:ryan@baggottsbots.com">ryan@baggottsbots.com</a><a href="https://baggottsbots.com/contact/">Contact</a><a href="https://baggottsbots.com/book/">Book a free strategy call</a></div>
+  </div>
+  <div class="wm" id="wm" aria-hidden="true"><span class="wm-l">Marketing that <br>hits different.</span><span class="wm-f">Marketing that <br>hits different.</span></div>
+  <div class="lgl"><p>© 2026 BaggottsBOTs Digital Marketing Agency. All rights reserved.</p><p>Serving <a href="#bluffton">Bluffton</a>, <a href="#hilton-head">Hilton Head Island</a>, <a href="#beaufort">Beaufort</a> and <a href="#beaufort-county">Beaufort County, SC</a>.</p></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-(function(){var pop=document.getElementById('bbPop');var back=document.getElementById('bbBack');var closeBtn=document.getElementById('bbClose');var seen=false;try{seen=sessionStorage.getItem('bbPopSeen')==='1'}catch(e){}function show(){back.classList.add('bb-show');pop.classList.add('bb-show');pop.setAttribute('aria-hidden','false')}function hide(){back.classList.remove('bb-show');pop.classList.remove('bb-show');pop.setAttribute('aria-hidden','true');try{sessionStorage.setItem('bbPopSeen','1')}catch(e){}}if(!seen)setTimeout(show,7000);closeBtn.addEventListener('click',hide);back.addEventListener('click',hide);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('bb-show'))hide()});pop.querySelectorAll('a').forEach(function(a){a.addEventListener('click',hide)})})();
+(function(){
+"use strict";
+var D=document,R=D.documentElement,W=window;
+function $(s,c){return(c||D).querySelector(s)}
+function $$(s,c){return[].slice.call((c||D).querySelectorAll(s))}
+
+/* menu, carousel, FAQ: plain JS so they work no matter what */
+var hdr=$('#hdr'),mt=$('#menuT');
+mt.addEventListener('click',function(){mt.setAttribute('aria-expanded',hdr.classList.toggle('open'))});
+$$('#menu a').forEach(function(a){a.addEventListener('click',function(){hdr.classList.remove('open');mt.setAttribute('aria-expanded','false')})});
+var car=$('#car'),scs=$$('.sc',car),dots=$$('#dots i');
+var RMc=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches,anim=0;
+function cw(){return scs[0].offsetWidth+12}
+function endSnap(){car.style.scrollSnapType=''}
+function go(x){
+  x=Math.max(0,Math.min(x,car.scrollWidth-car.clientWidth));
+  if(RMc){car.scrollTo({left:x});return}
+  cancelAnimationFrame(anim);
+  var s=car.scrollLeft,d=x-s;
+  if(Math.abs(d)<2){endSnap();return}
+  var t0=performance.now(),du=Math.min(950,460+Math.abs(d)*.32);
+  car.style.scrollSnapType='none';
+  (function f(n){var p=Math.min(1,(n-t0)/du);car.scrollLeft=s+d*(1-Math.pow(1-p,4));if(p<1)anim=requestAnimationFrame(f);else endSnap()})(t0);
+}
+function stop(){cancelAnimationFrame(anim);endSnap()}
+function idx(){return Math.round(car.scrollLeft/cw())}
+$('#cp').addEventListener('click',function(){go((idx()-1)*cw())});
+$('#cn').addEventListener('click',function(){go((idx()+1)*cw())});
+dots.forEach(function(d,i){d.addEventListener('click',function(){go(i*cw())})});
+car.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go((idx()+1)*cw())}else if(e.key==='ArrowLeft'){e.preventDefault();go((idx()-1)*cw())}});
+['touchstart','wheel'].forEach(function(t){car.addEventListener(t,stop,{passive:true})});
+var dn=false,sx=0,sl=0;
+car.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button||e.target.closest('a,button'))return;dn=true;sx=e.clientX;sl=car.scrollLeft;cancelAnimationFrame(anim);car.style.scrollSnapType='none';car.classList.add('drag')});
+W.addEventListener('pointermove',function(e){if(dn)car.scrollLeft=sl-(e.clientX-sx)});
+W.addEventListener('pointerup',function(){if(!dn)return;dn=false;car.classList.remove('drag');go(idx()*cw())});
+if('IntersectionObserver' in W){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('on',e.isIntersecting)})},{root:car,threshold:.6});scs.forEach(function(c){io.observe(c)});car.classList.add('mo')}
+car.addEventListener('scroll',function(){var k=idx();if(car.scrollLeft+car.clientWidth>=car.scrollWidth-6)k=scs.length-1;dots.forEach(function(d,i){d.classList.toggle('on',i===k)})},{passive:true});
+var G=W.gsap,ST=W.ScrollTrigger;
+$$('.fq').forEach(function(it){var b=$('button',it),a=$('.fq-a',it);b.addEventListener('click',function(){var o=it.classList.toggle('open');b.setAttribute('aria-expanded',o);if(G)G.to(a,{height:o?'auto':0,duration:.45,ease:'power3.inOut',onComplete:function(){if(ST)ST.refresh()}})})});
+function widget(){if(W.__bbw)return;W.__bbw=1;var s=D.createElement('script');s.src='https://paymegpt.com/widget.js';s.async=true;s.setAttribute('data-widget','92916885');D.body.appendChild(s)}
+if(!G||!ST){R.classList.add('nogsap');R.classList.remove('lock');widget();return}
+
+G.registerPlugin(ST);
+ST.config({ignoreMobileResize:true});
+var RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var Q='https://paymegpt.com/objects/quick-uploads/2/';
+var IMG=[Q+'2b573a6520f97b6a.jpg',Q+'947b6690a392854b.jpg',Q+'42086222520f383a.jpg',Q+'b5952a40c37d9302.jpg'];
+
+/* ---------- shader state: every value below is driven by GSAP ---------- */
+var S={dot:0,col:0,isharp:0,sharp:1,scene:0,out:1,zoom:1,amb:RM?0:1};
+var cv=$('#gl'),stage=$('#stage'),gl=null,U={},T=[],glOK=false,CW=1,CH=1,cell=20,vis=true;
+var fbA=$('#fbA'),fbB=$('#fbB'),brand=$('#brand'),wm=$('#wm');
+
+var VS='attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+var FS=[
+'#ifdef GL_FRAGMENT_PRECISION_HIGH','precision highp float;','#else','precision mediump float;','#endif',
+'varying vec2 v;',
+'uniform sampler2D tA;uniform sampler2D tB;',
+'uniform vec2 uRes;uniform vec4 uFA;uniform vec4 uFB;uniform vec2 uFocus;',
+'uniform float uCell;uniform float uDotScale;uniform float uColorMix;uniform float uSharpness;uniform float uTextureMix;uniform float uTime;uniform float uAmb;',
+'const vec3 BG=vec3(.0392);',
+'float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+'float ns(vec2 p){vec2 i=floor(p);vec2 f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+vec2(1.,1.)),f.x),f.y);}',
+/* sample a photo placed inside the canvas; edges feather into the page black so no rectangle ever shows */
+'vec3 smp(sampler2D t,vec4 f,vec2 uv){vec2 q=(uv-f.zw)*f.xy+.5;vec3 c=texture2D(t,clamp(q,0.,1.)).rgb;vec2 e=smoothstep(vec2(0.),vec2(.08,.03),q)*smoothstep(vec2(0.),vec2(.08,.03),1.-q);return mix(BG,max(c,BG),e.x*e.y);}',
+'void main(){',
+' vec2 px=v*uRes;float t=uTextureMix;float sh=uSharpness;',
+/* grid of cells; cells get coarser as sharpness drops (the pixelation ramp) */
+' float cell=uCell*mix(1.7,1.,smoothstep(.15,.9,sh));',
+' vec2 g=(px-.5*uRes)/cell;vec2 id=floor(g);vec2 f=fract(g)-.5;',
+' vec2 cuv=((id+.5)*cell+.5*uRes)/uRes;',
+' float r1=h21(id);float rc=h21(vec2(id.x,3.7));float asp=uRes.x/uRes.y;',
+/* drifting patches that keep breaking the crisp photo back into dots, away from the focal point */
+' float n=ns(id*.085+vec2(uTime*.06,-uTime*.045));',
+' float away=smoothstep(.16,.34,distance(vec2(cuv.x*asp,cuv.y),vec2(uFocus.x*asp,uFocus.y)));',
+' float shL=sh*(1.-.5*smoothstep(.6,.66,n)*away*uAmb);',
+/* texture crossfade, cell by cell from the top down, with a vertical cascade */
+' float ord=cuv.y*.6+r1*.4;',
+' float m=smoothstep(ord*.72,ord*.72+.28,t);',
+' float drop=.05+.13*rc;',
+' vec3 ca=smp(tA,uFA,vec2(cuv.x,cuv.y-drop*m));',
+' vec3 cb=smp(tB,uFB,vec2(cuv.x,cuv.y+drop*(1.-m)));',
+' vec3 cc=mix(ca,cb,m);',
+/* luminance to dot radius: black renders nothing, highlights render the largest dots */
+' float lv=smoothstep(.05,.62,dot(cc,vec3(.299,.587,.114)));',
+' float ap=clamp(uDotScale*1.6-r1*.6,0.,1.);ap=ap*ap*(3.-2.*ap);',
+' float aa=1.2/cell;',
+' float grow=smoothstep(.45,1.,shL);',
+' float r=mix((.1+.4*sqrt(lv))*step(.004,lv),.5+2.5*aa,grow)*ap;',
+' float rnd=mix(.62,0.,smoothstep(.5,.97,shL));',
+' vec2 q=abs(f)-vec2(r*(1.-rnd));',
+' float d=length(max(q,0.))+min(max(q.x,q.y),0.)-r*rnd;',
+' float mask=1.-smoothstep(-aa,aa,d);',
+/* as sharpness reaches 1 the dots merge and each cell shows the full resolution photo */
+' vec3 pa=smp(tA,uFA,vec2(v.x,v.y-drop*m));',
+' vec3 pb=smp(tB,uFB,vec2(v.x,v.y+drop*(1.-m)));',
+' vec3 dc=mix(cc,mix(pa,pb,m),smoothstep(.72,1.,shL));',
+' float l2=dot(dc,vec3(.299,.587,.114));',
+' vec3 mono=vec3(.3+.7*smoothstep(.03,.55,l2));',
+' dc=mix(mono,min(dc*mix(1.35,1.,grow),1.),uColorMix);',
+' vec3 col=mix(BG,dc,mask);',
+' col+=(1.-smoothstep(.05,.05+aa,length(f)))*.055*uAmb*(1.-lv)*smoothstep(.3,.95,v.y)*ap;',
+' gl_FragColor=vec4(col,1.);',
+'}'].join('\n');
+
+function initGL(){
+  try{gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'})||cv.getContext('experimental-webgl')}catch(e){gl=null}
+  if(!gl)return false;
+  function sh(type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){if(W.console)console.warn(gl.getShaderInfoLog(s));return null}return s}
+  var vs=sh(gl.VERTEX_SHADER,VS),fs=sh(gl.FRAGMENT_SHADER,FS);
+  if(!vs||!fs)return false;
+  var pr=gl.createProgram();gl.attachShader(pr,vs);gl.attachShader(pr,fs);gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return false;
+  gl.useProgram(pr);
+  var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  var loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  ['tA','tB','uRes','uFA','uFB','uFocus','uCell','uDotScale','uColorMix','uSharpness','uTextureMix','uTime','uAmb'].forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
+  gl.uniform1i(U.tA,0);gl.uniform1i(U.tB,1);
+  cv.addEventListener('webglcontextlost',function(e){e.preventDefault();glOK=false;R.classList.add('nogl')});
+  return true;
+}
+function mkTex(im){
+  var t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  return {t:t,ar:im.naturalWidth/im.naturalHeight};
+}
+function loadTex(k,cb){
+  var im=new Image();im.crossOrigin='anonymous';
+  im.onload=function(){if(glOK){try{T[k]=mkTex(im)}catch(e){if(k<2){glOK=false;R.classList.add('nogl')}}}if(cb)cb()};
+  im.onerror=function(){if(k<2&&glOK){glOK=false;R.classList.add('nogl')}if(cb)cb()};
+  im.src=IMG[k];
+}
+/* where each photo sits in the stage: s = height as a share of the stage, cx/cy = centre */
+var WIDE=W.matchMedia?W.matchMedia('(min-width:900px) and (min-aspect-ratio:1/1)'):null;
+function place(k){var mob=!(WIDE&&WIDE.matches);return k===0?(mob?{s:.95,cx:.5,cy:.6}:{s:1.14,cx:.5,cy:.57}):(mob?{s:.9,cx:.5,cy:.61}:{s:1.02,cx:.5,cy:.56})}
+function fitv(k){var t=T[k]||T[1]||T[0],P=place(k),sy=P.s*S.zoom,sx=sy*t.ar*CH/CW;return[1/sx,1/sy,P.cx,P.cy]}
+function focus(k){var P=place(k);return k===0?[P.cx,P.cy-.11*P.s]:[P.cx+.01,P.cy-.03*P.s]}
+function fit(el){var s=el&&el.firstElementChild;if(!s)return;el.style.fontSize='100px';var w=s.getBoundingClientRect().width;if(w>0)el.style.fontSize=(100*el.clientWidth/w).toFixed(2)+'px'}
+function size(){
+  var r=cv.getBoundingClientRect();CW=r.width||1;CH=r.height||1;
+  var dpr=Math.min(W.devicePixelRatio||1,2),w=Math.round(CW*dpr),h=Math.round(CH*dpr);
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+  cell=Math.max(8,Math.min(13,CW/40))*dpr;
+  fit(brand);fit(wm);
+}
+function draw(time){
+  var sc=Math.max(0,Math.min(2.9999,S.scene)),i=Math.floor(sc),m=sc-i;
+  var a=T[i]||T[1]||T[0],b=T[i+1]||T[1]||T[0];
+  if(!a||!b)return;
+  gl.viewport(0,0,cv.width,cv.height);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,a.t);
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,b.t);
+  var fa=fitv(i),fb=fitv(i+1),f0=focus(i),f1=focus(i+1);
+  gl.uniform2f(U.uRes,cv.width,cv.height);
+  gl.uniform4f(U.uFA,fa[0],fa[1],fa[2],fa[3]);gl.uniform4f(U.uFB,fb[0],fb[1],fb[2],fb[3]);
+  gl.uniform2f(U.uFocus,f0[0]+(f1[0]-f0[0])*m,f0[1]+(f1[1]-f0[1])*m);
+  gl.uniform1f(U.uCell,cell);gl.uniform1f(U.uDotScale,S.dot*S.out);gl.uniform1f(U.uColorMix,S.col);
+  gl.uniform1f(U.uSharpness,S.isharp*S.sharp);gl.uniform1f(U.uTextureMix,m);gl.uniform1f(U.uTime,time);gl.uniform1f(U.uAmb,S.amb);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+}
+G.ticker.add(function(time){
+  if(!vis)return;
+  if(glOK){var cr=cv.getBoundingClientRect(),dp=Math.min(W.devicePixelRatio||1,2);if(Math.abs(cr.width-CW)>.5||Math.abs(cr.height-CH)>.5||cv.width!==Math.round(cr.width*dp)||cv.height!==Math.round(cr.height*dp))size();draw(time)}
+  else{var k=Math.min(1,Math.max(0,S.scene));fbA.style.opacity=(1-k)*S.dot*S.out;fbB.style.opacity=k*S.out}
+});
+
+/* ---------- text helpers ---------- */
+function split(el){
+  var t=el.textContent.replace(/\s+/g,' ').trim(),out=[];
+  el.setAttribute('aria-label',t);el.textContent='';
+  t.split(' ').forEach(function(wd,i,arr){
+    var ws=D.createElement('span');ws.className='w';ws.setAttribute('aria-hidden','true');
+    wd.split('').forEach(function(ch){var c=D.createElement('span');c.className='c';c.textContent=ch;ws.appendChild(c);out.push(c)});
+    el.appendChild(ws);if(i<arr.length-1)el.appendChild(D.createTextNode(' '));
+  });
+  return out;
+}
+function flicker(chars,delay){return G.fromTo(chars,{opacity:0},{keyframes:{opacity:[0,1,.15,1]},duration:.42,ease:'none',delay:delay||0,stagger:{amount:Math.min(.9,chars.length*.022),from:'random'}})}
+
+/* ---------- initial states ---------- */
+var c0=$$('#c0 .fc'),c1=$$('#c1 .fc'),c2=$$('#c2 .fc'),c3=$$('#c3 .fc'),sts=$$('.st'),pl=$$('#prog li'),lb=$$('#prog b'),fl=$$('#prog i');
+$$('.fc').forEach(function(c){var t=(c.getAttribute('data-t')||'0,0,0').split(',');G.set(c,{transformPerspective:700,rotationY:+t[0],rotationX:+t[1],rotation:+t[2]})});
+var brandCh=split(brand.firstElementChild);
+var heroBits=[$('.hh'),$('.hr .lg'),$('.hr .note'),$('.hr .btn')];
+G.set(hdr,{autoAlpha:0,y:-14});G.set(heroBits,{autoAlpha:0,y:22});G.set(brandCh,{opacity:0});
+G.set('#gline',{strokeDasharray:1,strokeDashoffset:1});
+glOK=initGL();if(!glOK)R.classList.add('nogl');
+size();
+
+/* ---------- the pinned stage: one scrubbed master timeline ---------- */
+var tl=G.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#home',start:'top top',end:'bottom bottom',scrub:.5}});
+function sIn(k,at){tl.fromTo(sts[k],{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.32,ease:'power2.out'},at)}
+function sOut(k,at){tl.to(sts[k],{autoAlpha:0,y:-18,duration:.25,ease:'power2.in'},at)}
+function cIn(c,at){tl.fromTo(c,{autoAlpha:0,scale:.8,y:34},{autoAlpha:1,scale:1,y:0,duration:.42,stagger:.1,ease:'back.out(1.4)'},at)}
+function cOut(c,at){tl.to(c,{autoAlpha:0,scale:.92,y:-22,duration:.24,stagger:.04,ease:'power2.in'},at)}
+function pOn(k,at){tl.to(pl[k],{color:'#ffffff',backgroundColor:'rgba(255,255,255,0.1)',duration:.15},at).to(lb[k],{maxWidth:'2.9em',opacity:1,duration:.2},at)}
+function pOff(k,at){tl.to(pl[k],{color:'rgba(255,255,255,0.45)',backgroundColor:'rgba(255,255,255,0)',duration:.15},at).to(lb[k],{maxWidth:0,opacity:0,duration:.2},at).to(fl[k],{opacity:0,duration:.12},at)}
+function pFill(k,at,d){tl.fromTo(fl[k],{scaleX:0},{scaleX:1,duration:d},at)}
+/* break the photo into coarse dots, swap textures, resolve again */
+function morph(to,at,lo){
+  tl.fromTo(S,{sharp:1},{sharp:lo,duration:.34,ease:'power2.in',immediateRender:false},at)
+    .fromTo(S,{scene:to-1},{scene:to,duration:.46,ease:'power1.inOut',immediateRender:false},at+.2)
+    .fromTo(S,{sharp:lo},{sharp:1,duration:.36,ease:'power2.out',immediateRender:false},at+.52);
+}
+/* state 1 parallax and exit */
+tl.fromTo(c0,{y:0},{y:-40,duration:.7,stagger:.05,immediateRender:false},0)
+  .fromTo(c0,{autoAlpha:1,scale:1},{autoAlpha:0,scale:.95,duration:.3,stagger:.04,immediateRender:false},.5)
+  .to('#heroLock',{autoAlpha:0,y:-28,duration:.35,ease:'power1.in'},.5)
+  .to(brand,{autoAlpha:0,yPercent:35,duration:.5,ease:'power1.in'},.35)
+  .fromTo(S,{zoom:1},{zoom:1.07,duration:1.3,immediateRender:false},0)
+  .fromTo(S,{zoom:1.07},{zoom:1,duration:.6,ease:'power2.out',immediateRender:false},1.3);
+/* portrait to hand and phone */
+morph(1,.95,.2);
+tl.fromTo(['#prog','#stn'],{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:.3,ease:'power2.out'},1.75);
+sIn(0,1.8);pOn(0,1.85);cIn(c1,1.95);pFill(0,2,1.25);
+/* step 02 */
+cOut(c1,3.2);sOut(0,3.25);morph(2,3.25,.32);pOff(0,3.5);pOn(1,3.5);sIn(1,3.6);cIn(c2,3.8);pFill(1,3.75,1.2);
+/* step 03 */
+cOut(c2,4.9);sOut(1,4.95);morph(3,4.95,.32);pOff(1,5.2);pOn(2,5.2);sIn(2,5.3);cIn(c3,5.5);pFill(2,5.45,1.2);
+/* outro: the photo dissolves back into dots and out */
+cOut(c3,6.6);
+tl.fromTo('#outro',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.3,ease:'power2.out'},6.65)
+  .fromTo(S,{sharp:1},{sharp:.25,duration:.35,ease:'power2.in',immediateRender:false},6.75)
+  .fromTo(S,{out:1},{out:0,duration:.4,ease:'power1.in',immediateRender:false},6.95)
+  .to(['#stepsLock','#prog','#stn','#outro'],{autoAlpha:0,filter:'blur(8px)',duration:.25},7.25);
+ST.create({trigger:'#home',start:'top bottom',end:'bottom top',onToggle:function(s){vis=s.isActive}});
+ST.create({trigger:'#q',start:'top bottom',once:true,onEnter:widget});
+
+/* ---------- rest of the page ---------- */
+ST.create({trigger:'#light',start:'top 46px',end:'bottom 46px',toggleClass:{targets:hdr,className:'on-light'}});
+$$('[data-fl]').forEach(function(el){var ch=split(el);G.set(ch,{opacity:0});ST.create({trigger:el,start:'top 88%',once:true,onEnter:function(){flicker(ch)}})});
+$$('[data-up]').forEach(function(el){
+  var kids=el.getAttribute('data-up')==='kids'?[].slice.call(el.children):[el];
+  G.set(kids,{autoAlpha:0,y:28});
+  ST.create({trigger:el,start:'top 90%',once:true,onEnter:function(){G.to(kids,{autoAlpha:1,y:0,duration:.9,ease:'power3.out',stagger:.08})}});
+});
+$$('.hl').forEach(function(el){G.fromTo(el,{scaleX:0},{scaleX:1,duration:1.2,ease:'power3.inOut',scrollTrigger:{trigger:el,start:'top 95%',once:true}})});
+$$('[data-par]').forEach(function(el){G.fromTo(el,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:el.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+$$('[data-count]').forEach(function(el){
+  var end=+el.getAttribute('data-count'),o={v:0};el.textContent='0';
+  ST.create({trigger:el,start:'top 90%',once:true,onEnter:function(){G.to(o,{v:end,duration:1.6,ease:'power3.out',onUpdate:function(){el.textContent=Math.round(o.v)}})}});
+});
+G.fromTo('#endImg',{yPercent:-7,scale:1.08},{yPercent:7,scale:1,ease:'none',scrollTrigger:{trigger:'.end-i',start:'top bottom',end:'bottom top',scrub:true}});
+G.fromTo('.wm-f',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',ease:'none',scrollTrigger:{trigger:wm,start:'top 96%',end:'bottom bottom',scrub:.5}});
+['#svT','#mqT'].forEach(function(s){var e=$(s);e.innerHTML+=e.innerHTML});
+if(!RM){
+  var sv=G.to('#svT',{xPercent:-50,ease:'none',duration:40,repeat:-1});sv.totalTime(4000);
+  ST.create({trigger:'#services',start:'top bottom',end:'bottom top',onUpdate:function(s){var vel=s.getVelocity();G.to(sv,{timeScale:(vel<0?-1:1)*(1+Math.min(5,Math.abs(vel)/350)),duration:.3,overwrite:true})}});
+  G.to('#mqT',{xPercent:-50,ease:'none',duration:26,repeat:-1});
+}
+
+/* ---------- preloader, then the timed portrait intro ---------- */
+var pre=$('#pre'),pn=$('#preN'),P={v:0},got=0,started=false;
+function count(to,d){G.to(P,{v:to,duration:d||.5,ease:'power1.out',overwrite:true,onUpdate:function(){pn.textContent=Math.round(P.v)}})}
+function intro(){
+  var t=G.timeline({defaults:{ease:'power3.out'},onComplete:function(){ST.refresh()}});
+  t.to(S,{dot:1,duration:RM?.01:1.2,ease:'power2.out'},0)
+   .to(S,{col:1,duration:RM?.01:.9,ease:'power1.inOut'},RM?0:.95)
+   .to(S,{isharp:1,duration:RM?.01:1.35,ease:'power2.inOut'},RM?0:1.1)
+   .to(hdr,{autoAlpha:1,y:0,duration:.8},.25)
+   .to(heroBits,{autoAlpha:1,y:0,duration:.9,stagger:.09},.45)
+   .add(flicker(brandCh),.8)
+   .fromTo(c0,{autoAlpha:0,y:30,scale:.9},{autoAlpha:1,y:0,scale:1,duration:.9,stagger:.11,ease:'back.out(1.4)'},1.7)
+   .to('#gline',{strokeDashoffset:0,duration:1.2,ease:'power2.inOut'},2.05);
+  if(!RM)$$('.fc').forEach(function(c,i){G.to(c,{yPercent:-7,duration:2.6+(i%5)*.35,ease:'sine.inOut',yoyo:true,repeat:-1,delay:(i%5)*.25})});
+}
+function start(){
+  if(started)return;started=true;
+  G.timeline().to(P,{v:100,duration:.35,ease:'power1.out',overwrite:true,onUpdate:function(){pn.textContent=Math.round(P.v)}})
+    .to(pre,{autoAlpha:0,duration:.55,ease:'power2.inOut'})
+    .add(function(){R.classList.remove('lock');ST.refresh();intro()},'-=.3');
+}
+count(28,.8);
+[0,1].forEach(function(k){loadTex(k,function(){got++;count(28+34*got);if(got===2)start()})});
+setTimeout(start,4500);
+setTimeout(function(){loadTex(2);loadTex(3)},1200);
+
+var rz;W.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(size,150)});
+if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){size();ST.refresh()});
+W.addEventListener('load',function(){size();ST.refresh()});
+})();
 </script>
-<style id="bb-home-hero-guard">
-#home .hero-grid > div:first-child > a.btn[data-hero]{position:relative;z-index:1}
-/* Keep inner-page hero rules from the shared stylesheet off the home hero */
-@media (max-width:767px){
-  main > section#home{padding-top:0;padding-bottom:0}
-  main > section#home h1{font-size:56px}
-}
-@media (min-width:640px) and (max-width:767px){
-  main > section#home h1{font-size:100px}
-}
-</style>
-<style id="bb-home-wordmark-guard">
-/* Keep other pages' footer-wordmark rules in the shared stylesheet from forcing one long line */
-.footer-wordmark{font-size:clamp(56px,12.5vw,180px)!important;line-height:.9!important;letter-spacing:-.02em!important;white-space:normal!important;color:inherit!important}
-/* wm-fix-v1: footer wordmark wrap + fill animation, pricing card mobile overflow */
-footer .footer-wordmark{display:flex;flex-wrap:wrap;align-items:flex-end;column-gap:.2em;row-gap:.04em;white-space:normal;font-size:clamp(40px,12.5vw,180px);line-height:.92;letter-spacing:-.02em;max-width:100%}
-footer .footer-wordmark .wm-word{display:block;position:relative;margin:0;white-space:nowrap}
-footer .footer-wordmark .wm-line{display:block;color:transparent;-webkit-text-stroke:1.5px #4a4a42}
-footer .footer-wordmark .wm-fill{position:absolute;left:0;top:0;white-space:nowrap;color:transparent;background:linear-gradient(90deg,#f2f0e8 0%,#f2f0e8 28%,#FF00D4 100%);-webkit-background-clip:text;background-clip:text}
-footer .footer-wordmark .wm-hot .wm-fill{background:linear-gradient(90deg,#f2f0e8 0%,#FF00D4 55%,#8A2BFF 100%);-webkit-background-clip:text;background-clip:text}
-footer .footer-wordmark.wm-js .wm-fill{clip-path:inset(-.1em 100% -.1em 0)}
-footer .footer-wordmark.wm-go .wm-fill{animation:wmFill 1s cubic-bezier(.65,0,.35,1) forwards}
-footer .footer-wordmark.wm-go .wm-word:nth-child(2) .wm-fill{animation-delay:.25s}
-footer .footer-wordmark.wm-go .wm-word:nth-child(3) .wm-fill{animation-delay:.5s}
-footer .footer-wordmark.wm-go .wm-word:nth-child(4) .wm-fill{animation-delay:.75s}
-@keyframes wmFill{from{clip-path:inset(-.1em 100% -.1em 0)}to{clip-path:inset(-.1em 0 -.1em 0)}}
-@media (prefers-reduced-motion:reduce){footer .footer-wordmark.wm-js .wm-fill,footer .footer-wordmark.wm-go .wm-fill{clip-path:none;animation:none}}
-.svcpage .allin .price{white-space:normal;overflow-wrap:anywhere;font-size:clamp(30px,9vw,46px);line-height:1.05}
-</style>
-<script>(function(){var w=document.querySelector('.footer-wordmark');if(!w)return;var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm||!('IntersectionObserver' in window))return;w.classList.add('wm-js');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){w.classList.add('wm-go');io.disconnect();}},{threshold:.35});io.observe(w);})();</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<div class="bb-back" id="bbBack"></div>
+<div class="bb-pop" id="bbPop" role="dialog" aria-modal="true" aria-labelledby="nlTitle" aria-hidden="true">
+  <div class="nl-card" id="nlCard">
+    <div class="nl-glow"></div>
+    <button class="bb-close" id="bbClose" type="button" aria-label="Close">&times;</button>
+    <div class="nl-in">
+      <div class="nl-form">
+        <p class="nl-eb">The BaggottsBOTs newsletter</p>
+        <h2 class="nl-h" id="nlTitle">Marketing that hits different. <span>In your inbox.</span></h2>
+        <p class="nl-p">Practical marketing and AI ideas for Bluffton, Hilton Head Island and Beaufort businesses. No fluff, no spam.</p>
+        <form class="nl-f" id="nlForm" novalidate>
+          <label class="nl-fl"><input id="nlName" name="full_name" type="text" autocomplete="name" placeholder=" " required><span>Full name *</span></label>
+          <label class="nl-fl"><input id="nlEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder=" " required><span>Email *</span></label>
+          <label class="nl-fl"><input id="nlPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder=" "><span>Phone (optional)</span></label>
+          <label class="nl-ck" id="nlCkWrap"><input id="nlCk" name="consent" type="checkbox" required><span class="nl-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span><span>Yes, send me marketing tips and updates from BaggottsBOTs. I can unsubscribe anytime. *</span></label>
+          <button class="nl-btn" id="nlBtn" type="submit">Sign me up <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+          <p class="nl-err" id="nlErr" role="alert"></p>
+          <p class="nl-fine">We respect your inbox. Unsubscribe anytime.</p>
+        </form>
+      </div>
+      <div class="nl-ok" id="nlOk" tabindex="-1">
+        <div class="nl-tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></div>
+        <h2 class="nl-h">You're <span>in.</span></h2>
+        <p class="nl-p">Check your inbox for a welcome note from Ryan. Talk soon.</p>
+      </div>
+    </div>
+  </div>
+</div>
 <script>
-  AOS.init({ once: true, duration: 700, offset: 80 });
+(function(){var HOOK='https://paymegpt.com/api/webhooks/flow/10314/5271130f5a817b6fc1ca4bd2b1cf92e0d8f350e98268de8dd14e6b0b7028affd';var pop=document.getElementById('bbPop'),back=document.getElementById('bbBack'),closeBtn=document.getElementById('bbClose'),card=document.getElementById('nlCard'),form=document.getElementById('nlForm'),btn=document.getElementById('nlBtn'),err=document.getElementById('nlErr'),nm=document.getElementById('nlName'),em=document.getElementById('nlEmail'),ph=document.getElementById('nlPhone'),ck=document.getElementById('nlCk'),ckWrap=document.getElementById('nlCkWrap');if(!pop||!form)return;var seen=false,sub=false;try{seen=sessionStorage.getItem('bbPopSeen')==='1';sub=localStorage.getItem('bbNewsSub')==='1'}catch(e){}function show(){back.classList.add('bb-show');pop.classList.add('bb-show');pop.setAttribute('aria-hidden','false')}function hide(){back.classList.remove('bb-show');pop.classList.remove('bb-show');pop.setAttribute('aria-hidden','true');try{sessionStorage.setItem('bbPopSeen','1')}catch(e){}}if(!seen&&!sub)setTimeout(show,7000);closeBtn.addEventListener('click',hide);back.addEventListener('click',hide);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('bb-show'))hide()});function e164(p){var d=(p||'').replace(/\D/g,'');if(!d)return'';if(d.length===10)return'+1'+d;return'+'+d}function bad(el,on){el.classList.toggle('nl-bad',on)}[nm,em].forEach(function(i){i.addEventListener('input',function(){bad(i.parentNode,false);err.textContent=''})});ck.addEventListener('change',function(){bad(ckWrap,false);err.textContent=''});form.addEventListener('submit',function(e){e.preventDefault();err.textContent='';var name=nm.value.trim(),email=em.value.trim(),phone=e164(ph.value);bad(nm.parentNode,!name);var okEmail=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);bad(em.parentNode,!okEmail);bad(ckWrap,!ck.checked);if(!name){err.textContent='Please add your full name.';nm.focus();return}if(!okEmail){err.textContent='Please add a valid email.';em.focus();return}if(!ck.checked){err.textContent='Please check the box to sign up.';ck.focus();return}btn.disabled=true;btn.firstChild.nodeValue='Signing you up... ';var payload={contactName:name,contactEmail:email,channel:'email',data:{full_name:name,first_name:name.split(/\s+/)[0],email:email,phone:phone,consent:'Yes',source:'Website newsletter popup',page_url:location.href.split('#')[0]}};if(phone)payload.contactPhone=phone;var body=JSON.stringify(payload);function done(){try{localStorage.setItem('bbNewsSub','1');sessionStorage.setItem('bbPopSeen','1')}catch(e){}card.classList.add('nl-done');var ok=document.getElementById('nlOk');if(ok)ok.focus();setTimeout(hide,4200)}fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:body}).then(function(){done()}).catch(function(){fetch(HOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:body}).then(done,function(){btn.disabled=false;btn.firstChild.nodeValue='Sign me up ';err.textContent='Something went wrong. Please try again.'})})})})();
 </script>
 
 <!-- TRACKING:BODY START (managed by Coding Agent — do not edit) -->
 <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MSWVBVN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9JV3CX4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- Custom Body End HTML -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=AW-652189019"></script>
