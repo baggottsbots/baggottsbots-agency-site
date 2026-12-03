@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/contact/</loc>
+    <lastmod>2026-12-03T17:27:17.431Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/services/seo/</loc>
     <lastmod>2026-12-03T17:25:33.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -78,11 +83,6 @@
   <url>
     <loc>https://baggottsbots.com/explainer-video-skill/</loc>
     <lastmod>2026-12-03T17:15:10.587Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/contact/</loc>
-    <lastmod>2026-12-03T17:14:53.033Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
