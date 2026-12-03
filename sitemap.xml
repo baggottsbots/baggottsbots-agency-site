@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/book/</loc>
+    <lastmod>2026-12-03T17:14:31.112Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/blog/winvotes-2026-beaufort-county-elections/</loc>
     <lastmod>2026-12-03T17:14:13.826Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -153,11 +158,6 @@
   <url>
     <loc>https://baggottsbots.com/contact/</loc>
     <lastmod>2026-12-03T17:09:47.211Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/book/</loc>
-    <lastmod>2026-12-03T17:09:47.142Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
