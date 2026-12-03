@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/services/ai-training-workshops/</loc>
+    <lastmod>2026-12-03T17:16:21.805Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/services/ai-agents-chatbots/</loc>
     <lastmod>2026-12-03T17:16:10.241Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -153,11 +158,6 @@
   <url>
     <loc>https://baggottsbots.com/services/email-marketing/</loc>
     <lastmod>2026-12-03T17:09:47.855Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/services/ai-training-workshops/</loc>
-    <lastmod>2026-12-03T17:09:47.736Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
