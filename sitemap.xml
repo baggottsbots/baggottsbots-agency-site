@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/services/email-marketing/</loc>
+    <lastmod>2026-12-03T17:16:59.162Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/services/custom-software-development/</loc>
     <lastmod>2026-12-03T17:16:43.256Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -158,11 +163,6 @@
   <url>
     <loc>https://baggottsbots.com/services/google-ads-management/</loc>
     <lastmod>2026-12-03T17:09:48.065Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/services/email-marketing/</loc>
-    <lastmod>2026-12-03T17:09:47.855Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
