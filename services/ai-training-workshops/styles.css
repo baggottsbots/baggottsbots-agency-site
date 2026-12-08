@@ -72,3 +72,14 @@ footer .footer-wordmark.wm-go .wm-word:nth-child(4) .wm-fill{animation-delay:.75
 @keyframes wmFill{from{clip-path:inset(-.1em 100% -.1em 0)}to{clip-path:inset(-.1em 0 -.1em 0)}}
 @media (prefers-reduced-motion:reduce){footer .footer-wordmark.wm-js .wm-fill,footer .footer-wordmark.wm-go .wm-fill{clip-path:none;animation:none}}
 .svcpage .allin .price{white-space:normal;overflow-wrap:anywhere;font-size:clamp(30px,9vw,46px);line-height:1.05}
+.svcpage table.compare td:nth-child(2){white-space:normal}
+@media (max-width:767px){
+.svcpage .compare-wrap{overflow-x:visible;border:0}
+.svcpage table.compare{min-width:0;width:100%;display:block}
+.svcpage table.compare thead{display:none}
+.svcpage table.compare tbody{display:grid;gap:14px}
+.svcpage table.compare tr{display:block;border:1px solid #33332d;background:#151514;padding:18px 18px 6px}
+.svcpage table.compare td{display:block;padding:0 0 12px;border:0;white-space:normal;font-size:15px;line-height:1.6}
+.svcpage table.compare td:first-child{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-weight:700;font-size:22px;line-height:1.1;color:#f2f0e8;padding-bottom:14px}
+.svcpage table.compare td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#FF00D4;margin-bottom:3px}
+}
