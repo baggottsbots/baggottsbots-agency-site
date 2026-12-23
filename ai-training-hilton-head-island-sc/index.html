@@ -98,90 +98,498 @@
 <!-- End SEO Meta Tags -->
 
 <!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
-<!-- native-events:start --><script>window.__nativeSiteConfig={"ga4":"G-TKGY8VC059","meta":"1685211293354991","ads":"AW-652189019","label":"rLsUCL2lndMdENu6_rYC","phone":true,"consent":"prompt","site":"2:baggottsbots:baggottsbots-agency-site","origins":["https://paymegpt.com"]};
+<!-- native-events:start --><script>window.__nativeSiteConfig={"banner":{"theme":"dark","background":"#121214","text":"#F5F5F7","button":"#29292E","buttonText":"#FFFFFF","radius":18,"message":"We use cookies to measure website performance and improve your experience.","decline":"Decline","allow":"Allow"},"ga4":"G-TKGY8VC059","meta":"1685211293354991","ads":"AW-652189019","label":"rLsUCL2lndMdENu6_rYC","phone":true,"consent":"prompt","pageId":10442,"site":"2:baggottsbots:baggottsbots-agency-site","origins":["https://paymegpt.com"]};
 /* Runs only on pages whose owner has reviewed and enabled native tracking. */
-(function(c){
-  'use strict';
+(function (c) {
+  "use strict";
   if (!c || window.__siteTrackingLoaded) return;
-  window.__siteTrackingLoaded=true;
-  var seen=new Set(), recent=new Map(), ga=false, ads=false, google=false, meta=false;
-  var layer=window.dataLayer=window.dataLayer||[];
-  var tag=window.gtag=window.gtag||function(){layer.push(arguments)};
-  function load(src){var s=document.createElement('script');s.async=true;s.src=src;document.head.appendChild(s)}
-  function safe(fn){try{fn()}catch(_){}}
-  function consent(analytics,marketing){
-    var blocked=navigator.globalPrivacyControl===true;
-    ga=analytics===true&&!blocked; ads=marketing===true&&!blocked;
-    if(meta) safe(function(){window.fbq('consent',ads?'grant':'revoke')});
-    if((ga&&c.ga4)||(ads&&c.ads)) safe(function(){
-      if(!google){google=true;load('https://www.googletagmanager.com/gtag/js?id='+(ga&&c.ga4||c.ads));tag('js',new Date())}
-      if(ga&&c.ga4&&!seen.has('ga')){seen.add('ga');tag('config',c.ga4,{send_page_view:true})}
-      if(ads&&c.ads&&!seen.has('ads')){seen.add('ads');tag('config',c.ads,{send_page_view:false})}
+  window.__siteTrackingLoaded = true;
+  var seen = new Set(),
+    recent = new Map(),
+    ga = false,
+    ads = false,
+    google = false,
+    meta = false;
+  var layer = (window.dataLayer = window.dataLayer || []);
+  var tag = (window.gtag =
+    window.gtag ||
+    function () {
+      layer.push(arguments);
     });
-    if(ads&&c.meta&&!meta) safe(function(){
-      meta=true;
-      if(!window.fbq){var f=window.fbq=function(){f.callMethod?f.callMethod.apply(f,arguments):f.queue.push(arguments)};window._fbq=f;f.queue=[];f.push=f;f.loaded=true;f.version='2.0';load('https://connect.facebook.net/en_US/fbevents.js')}
-      window.fbq('init',c.meta);window.fbq('trackSingle',c.meta,'PageView');
+  function load(src) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = src;
+    document.head.appendChild(s);
+  }
+  function safe(fn) {
+    try {
+      fn();
+    } catch (_) {}
+  }
+  function consent(analytics, marketing) {
+    var blocked = navigator.globalPrivacyControl === true;
+    ga = analytics === true && !blocked;
+    ads = marketing === true && !blocked;
+    if (meta)
+      safe(function () {
+        window.fbq("consent", ads ? "grant" : "revoke");
+      });
+    if ((ga && c.ga4) || (ads && c.ads))
+      safe(function () {
+        if (!google) {
+          google = true;
+          load(
+            "https://www.googletagmanager.com/gtag/js?id=" +
+              ((ga && c.ga4) || c.ads),
+          );
+          tag("js", new Date());
+        }
+        if (ga && c.ga4 && !seen.has("ga")) {
+          seen.add("ga");
+          tag("config", c.ga4, { send_page_view: true });
+        }
+        if (ads && c.ads && !seen.has("ads")) {
+          seen.add("ads");
+          tag("config", c.ads, { send_page_view: false });
+        }
+      });
+    if (ads && c.meta && !meta)
+      safe(function () {
+        meta = true;
+        if (!window.fbq) {
+          var f = (window.fbq = function () {
+            f.callMethod
+              ? f.callMethod.apply(f, arguments)
+              : f.queue.push(arguments);
+          });
+          window._fbq = f;
+          f.queue = [];
+          f.push = f;
+          f.loaded = true;
+          f.version = "2.0";
+          load("https://connect.facebook.net/en_US/fbevents.js");
+        }
+        window.fbq("init", c.meta);
+        window.fbq("trackSingle", c.meta, "PageView");
+      });
+  }
+  function ruleFor(key) {
+    return c.rules?.find(function (r) {
+      return r.source === c.pageId + ":" + key;
     });
   }
-  function lead(id,key){
-    if(seen.has(id))return;
+  function convert(id, key, booking) {
+    var rule = ruleFor(key);
+    if (!rule || rule.outcome === "none" || seen.has(id)) return;
+    if (rule.outcome === "purchase" && !booking?.isPaid) return;
     seen.add(id);
-    var now=Date.now();if(now-(recent.get(key)||0)<2500)return;recent.set(key,now);
-    if(ga&&c.ga4)safe(function(){tag('event','generate_lead',{send_to:c.ga4})});
-    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Lead',{},{eventID:id})});
-    if(ads&&c.ads)safe(function(){tag('event','conversion',{send_to:c.ads+'/'+c.label,transaction_id:id})});
+    var now = Date.now();
+    if (!booking && now - (recent.get(key) || 0) < 2500) return;
+    recent.set(key, now);
+    var names = {
+      lead: ["generate_lead", "Lead"],
+      newsletter: ["sign_up", "Subscribe"],
+      download: ["file_download", "ResourceDownload"],
+      booking: ["schedule_appointment", "Schedule"],
+      purchase: ["purchase", "Purchase"],
+      custom: [rule.event, rule.event],
+      phone: ["phone_click", "Contact"],
+    }[rule.outcome];
+    if (!names) return;
+    var purchase = rule.outcome === "purchase";
+    var commerce =
+      purchase && booking.value > 0 && /^[a-z]{3}$/i.test(booking.currency)
+        ? { value: booking.value, currency: booking.currency.toUpperCase() }
+        : {};
+    if (ga && c.ga4 && rule.ga4 && !(purchase && booking.measurement === c.ga4))
+      safe(function () {
+        var params = Object.assign({ send_to: c.ga4 }, commerce);
+        if (purchase) params.transaction_id = id;
+        tag("event", names[0], params);
+      });
+    if (
+      ads &&
+      c.meta &&
+      rule.meta &&
+      !(booking?.pixel === c.meta && purchase === booking.isPaid)
+    )
+      safe(function () {
+        window.fbq(
+          ["custom", "download"].includes(rule.outcome)
+            ? "trackSingleCustom"
+            : "trackSingle",
+          c.meta,
+          names[1],
+          commerce,
+          { eventID: id },
+        );
+      });
+    if (ads && c.ads && rule.adsLabel)
+      safe(function () {
+        tag(
+          "event",
+          "conversion",
+          Object.assign(
+            { send_to: c.ads + "/" + rule.adsLabel, transaction_id: id },
+            commerce,
+          ),
+        );
+      });
   }
-  window.addEventListener('paymegpt-form:submitted',function(e){
-    var d=e.detail||{};if(/^[1-9]\d*$/.test(d.formId)&&/^[1-9]\d*$/.test(d.submissionId))lead('form-'+d.formId+'-'+d.submissionId,'form-'+d.formId);
-  });
-  document.addEventListener('click',function(event){
-    var a=event.target.closest&&event.target.closest('a[href]');if(!a||a.protocol!=='tel:')return;
-    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Contact')});
-    if(ga&&c.phone&&c.ga4)safe(function(){tag('event','phone_click',{send_to:c.ga4})});
-  },true);
-  var original=window.fetch;
-  if(original)window.fetch=function(input,init){
-    var match, url;
-    try{
-      url=new URL(input.url||String(input),location.href);
-      if((init&&init.method||input.method||'GET').toUpperCase()==='POST' && (url.origin===location.origin||c.origins.includes(url.origin)))match=url.pathname.match(/^\/api\/webhooks\/flow\/([\w-]+)\/[^/]+\/?$/);
-      if(match && window.PMGAds && init && typeof init.body==='string' && new Headers(init.headers).get('content-type')?.includes('application/json')){
-        var data=JSON.parse(init.body), attribution=window.PMGAds.attribution();
-        if(data && !Array.isArray(data)&&typeof data==='object'&&Object.keys(attribution).length)init=Object.assign({},init,{body:JSON.stringify(Object.assign(data,{ad_attribution:attribution}))});
-      }
-    }catch(_){}
-    var result=original.call(this,input,init);if(!match)return result;
-    return result.then(function(res){
-      if(res.ok)safe(function(){res.clone().json().then(function(body){
-        if(body.success===true&&body.contactId&&body.flowRunId&&/^[\w-]{1,120}$/.test(body.flowRunId))lead('flow-'+match[1]+'-'+body.flowRunId,'flow-'+match[1]);
-      }).catch(function(){})});return res;
+  window.addEventListener("message", function (e) {
+    var d = e.data;
+    if (
+      !d ||
+      d.type !== "pmg:booking-confirmed" ||
+      !c.rules ||
+      !e.source ||
+      !/^[-\w]{1,128}$/.test(d.slug) ||
+      !/^[-\w.]{1,200}$/.test(d.eventId) ||
+      typeof d.isPaid !== "boolean"
+    )
+      return;
+    var frame = Array.from(document.querySelectorAll("iframe")).find(
+      function (f) {
+        return f.contentWindow === e.source;
+      },
+    );
+    if (!frame) return;
+    safe(function () {
+      var url = new URL(frame.src, location.href);
+      if (
+        url.origin !== e.origin ||
+        url.pathname.replace(/\/$/, "") !== "/book/" + d.slug
+      )
+        return;
+      var storageKey = "pmg-booked:" + c.site + ":" + d.eventId;
+      if (!ga && !ads) return;
+      var duplicate = false;
+      safe(function () {
+        duplicate = sessionStorage.getItem(storageKey) === "1";
+        sessionStorage.setItem(storageKey, "1");
+      });
+      if (!duplicate) convert(d.eventId, "booking:" + d.slug, d);
     });
-  };
-  window.PMGAds={attribution:function(){var a={};if(!ads)return a;var u=new URL(location.href);['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid'].forEach(function(k){var v=u.searchParams.get(k);if(v)a[k]=v.slice(0,300)});if(Object.keys(a).length){a.landing_page=u.origin+u.pathname;a.captured_at=new Date().toISOString()}return a}};
-  var decided=false;
-  var key='site-tracking-choice:'+c.site, banner;
-  function choice(a,m){decided=true;if(banner)banner.remove();consent(a,m)}
-  window.addEventListener('pmg:consent',function(e){choice(e.detail?.analytics,e.detail?.marketing)});
-  var signals={};
-  function checkSignals(){var found=false;for(var i=0;i<layer.length;i++){var item=layer[i];if(item&&item[0]==='consent'&&item[2]){found=true;Object.assign(signals,item[2])}}
-    if(found)choice(signals.analytics_storage==='granted',signals.ad_storage==='granted'&&signals.ad_user_data!=='denied');return found}
-  if(navigator.globalPrivacyControl===true)return;
-  var oldPush=layer.push;
-  layer.push=function(){var result=oldPush.apply(this,arguments);for(var j=0;j<arguments.length;j++)if(arguments[j]?.[0]==='consent')checkSignals();return result};
-  if(checkSignals())return;
-  if(window.PMGConsent){choice(window.PMGConsent.analytics,window.PMGConsent.marketing);return}
-  if(c.consent!=='prompt')return;
-  var saved;safe(function(){saved=localStorage.getItem(key)});
-  if(saved){choice(saved==='yes',saved==='yes');return}
-  function prompt(){
-    if(decided)return;
-    banner=document.createElement('aside');banner.setAttribute('aria-label','Privacy choices');banner.style.cssText='position:fixed;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;background:#fff;color:#15171a;box-shadow:0 4px 24px #0003;border-radius:12px;padding:16px;z-index:2147483646;font:15px/1.4 system-ui';
-    banner.textContent='Allow analytics and advertising cookies to measure visits, enquiries and phone clicks?';
-    var row=document.createElement('div');banner.appendChild(row);
-    ['Decline','Allow'].forEach(function(label,i){var b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;color:inherit;background:transparent;border:1px solid;padding:8px 16px;border-radius:8px;margin:10px 10px 0 0';b.onclick=function(){safe(function(){localStorage.setItem(key,i?'yes':'no')});choice(!!i,!!i)};row.appendChild(b)});document.body.appendChild(banner);
+  });
+  function lead(id, key) {
+    if (c.rules) return convert(id, key);
+    if (seen.has(id)) return;
+    seen.add(id);
+    var now = Date.now();
+    if (now - (recent.get(key) || 0) < 2500) return;
+    recent.set(key, now);
+    if (ga && c.ga4)
+      safe(function () {
+        tag("event", "generate_lead", { send_to: c.ga4 });
+      });
+    if (ads && c.meta)
+      safe(function () {
+        window.fbq("trackSingle", c.meta, "Lead", {}, { eventID: id });
+      });
+    if (ads && c.ads)
+      safe(function () {
+        tag("event", "conversion", {
+          send_to: c.ads + "/" + c.label,
+          transaction_id: id,
+        });
+      });
   }
-  if(document.body)prompt();else document.addEventListener('DOMContentLoaded',prompt,{once:true});
+  window.addEventListener("paymegpt-form:submitted", function (e) {
+    var d = e.detail || {};
+    if (/^[1-9]\d*$/.test(d.formId) && /^[1-9]\d*$/.test(d.submissionId))
+      lead(
+        "form-" + d.formId + "-" + d.submissionId,
+        "form:" + (d.publicId || d.formId),
+      );
+  });
+  document.addEventListener(
+    "click",
+    function (event) {
+      var a = event.target.closest && event.target.closest("a[href]");
+      if (!a || a.protocol !== "tel:") return;
+      if (ruleFor("phone")) return convert("phone-" + Date.now(), "phone");
+      if (ads && c.meta)
+        safe(function () {
+          window.fbq("trackSingle", c.meta, "Contact");
+        });
+      if (ga && c.phone && c.ga4)
+        safe(function () {
+          tag("event", "phone_click", { send_to: c.ga4 });
+        });
+    },
+    true,
+  );
+  // Attribute synchronous fetch calls to their submitting form, never to a
+  // later unrelated request. Async handlers can pass pmgFormId in fetch options.
+  var submitting = "";
+  document.addEventListener(
+    "submit",
+    function (e) {
+      submitting = e.target?.dataset?.conversionId || e.target?.id || "";
+      Promise.resolve().then(function () {
+        submitting = "";
+      });
+    },
+    true,
+  );
+  var original = window.fetch;
+  if (original)
+    window.fetch = function (input, init) {
+      var match,
+        url,
+        checkout = false;
+      var formKey = "webform:" + (init?.pmgFormId || submitting);
+      var byForm = c.rules?.some(function (r) {
+        return r.source.startsWith(c.pageId + ":webform:");
+      });
+      try {
+        url = new URL(input.url || String(input), location.href);
+        if (
+          ((init && init.method) || input.method || "GET").toUpperCase() ===
+            "POST" &&
+          (url.origin === location.origin || c.origins.includes(url.origin))
+        )
+          match = url.pathname.match(
+            /^\/api\/webhooks\/flow\/([\w-]+)\/[^/]+\/?$/,
+          );
+        checkout =
+          ruleFor("checkout") &&
+          (init?.method || input.method || "GET").toUpperCase() === "POST" &&
+          (url.origin === location.origin || c.origins.includes(url.origin)) &&
+          /^\/api\/landing-pages\/public\/[^/]+\/checkout\/confirm$/.test(
+            url.pathname,
+          );
+        if (
+          match &&
+          window.PMGAds &&
+          init &&
+          typeof init.body === "string" &&
+          new Headers(init.headers)
+            .get("content-type")
+            ?.includes("application/json")
+        ) {
+          var data = JSON.parse(init.body),
+            attribution = window.PMGAds.attribution();
+          if (
+            data &&
+            !Array.isArray(data) &&
+            typeof data === "object" &&
+            Object.keys(attribution).length
+          )
+            init = Object.assign({}, init, {
+              body: JSON.stringify(
+                Object.assign(data, { ad_attribution: attribution }),
+              ),
+            });
+        }
+      } catch (_) {}
+      var result = original.call(this, input, init);
+      if (!match && !checkout) return result;
+      return result.then(function (res) {
+        if (res.ok)
+          safe(function () {
+            res
+              .clone()
+              .json()
+              .then(function (body) {
+                if (checkout) {
+                  if (
+                    body.success === true &&
+                    body.confirmed === true &&
+                    body.paidPurchase === true &&
+                    body.trackingPageId === c.pageId &&
+                    Number.isSafeInteger(body.grantId) &&
+                    (ads || ga)
+                  ) {
+                    var key = "purchase-" + body.grantId,
+                      duplicate = false;
+                    safe(function () {
+                      duplicate = localStorage.getItem("pmg:" + key) === "1";
+                      localStorage.setItem("pmg:" + key, "1");
+                    });
+                    if (!duplicate)
+                      convert(key, "checkout", {
+                        isPaid: true,
+                        value: body.value,
+                        currency: body.currency,
+                      });
+                  }
+                  return;
+                }
+                if (
+                  body.success === true &&
+                  body.status !== "failed" &&
+                  body.contactId &&
+                  body.flowRunId &&
+                  /^[\w-]{1,120}$/.test(body.flowRunId)
+                )
+                  lead(
+                    "flow-" + match[1] + "-" + body.flowRunId,
+                    byForm ? formKey : "flow:" + match[1],
+                  );
+              })
+              .catch(function () {});
+          });
+        return res;
+      });
+    };
+  window.PMGAds = {
+    attribution: function () {
+      var a = {};
+      if (!ads) return a;
+      var u = new URL(location.href);
+      [
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_term",
+        "utm_content",
+        "gclid",
+        "gbraid",
+        "wbraid",
+      ].forEach(function (k) {
+        var v = u.searchParams.get(k);
+        if (v) a[k] = v.slice(0, 300);
+      });
+      if (Object.keys(a).length) {
+        a.landing_page = u.origin + u.pathname;
+        a.captured_at = new Date().toISOString();
+      }
+      return a;
+    },
+  };
+  var decided = false;
+  var key = "site-tracking-choice:" + c.site,
+    banner,
+    observer;
+  function choice(a, m) {
+    decided = true;
+    observer?.disconnect();
+    if (banner) banner.remove();
+    consent(a, m);
+  }
+  window.addEventListener("pmg:consent", function (e) {
+    choice(e.detail?.analytics, e.detail?.marketing);
+  });
+  var signals = {};
+  function checkSignals() {
+    var found = false;
+    for (var i = 0; i < layer.length; i++) {
+      var item = layer[i];
+      if (item && item[0] === "consent" && item[2]) {
+        found = true;
+        Object.assign(signals, item[2]);
+      }
+    }
+    if (found)
+      choice(
+        signals.analytics_storage === "granted",
+        signals.ad_storage === "granted" && signals.ad_user_data !== "denied",
+      );
+    return found;
+  }
+  if (navigator.globalPrivacyControl === true) return;
+  var oldPush = layer.push;
+  layer.push = function () {
+    var result = oldPush.apply(this, arguments);
+    for (var j = 0; j < arguments.length; j++)
+      if (arguments[j]?.[0] === "consent") checkSignals();
+    return result;
+  };
+  if (checkSignals()) return;
+  if (window.PMGConsent) {
+    choice(window.PMGConsent.analytics, window.PMGConsent.marketing);
+    return;
+  }
+  if (c.consent !== "prompt") return;
+  var saved;
+  safe(function () {
+    saved = localStorage.getItem(key);
+  });
+  if (saved) {
+    choice(saved === "yes", saved === "yes");
+    return;
+  }
+  function prompt() {
+    if (decided) return;
+    var style = c.banner || {};
+    function darkPage() {
+      if (style.theme && style.theme !== "auto") return style.theme === "dark";
+      for (var el of [document.body, document.documentElement]) {
+        var css = getComputedStyle(el),
+          rgb = css.backgroundColor.match(/[\d.]+/g);
+        if (rgb && rgb.length >= 3 && Number(rgb[3] ?? 1) > 0.5)
+          return 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2] < 140;
+      }
+      return getComputedStyle(document.documentElement).colorScheme === "dark";
+    }
+    var dark = darkPage(),
+      bg = style.background || (dark ? "#141416" : "#ffffff"),
+      fg = style.text || (dark ? "#fafafa" : "#17171b");
+    var radius = style.radius ?? 16;
+    banner = document.createElement("aside");
+    banner.setAttribute("aria-label", "Privacy choices");
+    banner.style.cssText = `position:fixed;box-sizing:border-box;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:12px;right:12px;max-width:500px;margin:auto;background:${bg};color:${fg};border:1px solid ${dark ? "#ffffff38" : "#0002"};box-shadow:0 6px 28px #0003;border-radius:${radius}px;padding:14px;z-index:2147483646;font:14px/1.4 system-ui;overflow-wrap:anywhere;max-height:70vh;overflow:auto`;
+    banner.textContent =
+      style.message ||
+      "Allow analytics and advertising cookies to measure visits, enquiries and phone clicks?";
+    var row = document.createElement("div");
+    row.style.cssText = "display:flex;gap:10px;margin-top:10px";
+    banner.appendChild(row);
+    [style.decline || "Decline", style.allow || "Allow"].forEach(
+      function (label, i) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.style.cssText = `flex:1;min-width:0;min-height:44px;font:inherit;font-weight:600;cursor:pointer;color:${style.buttonText || fg};background:${style.button || (dark ? "#252529" : "#f3f4f6")};border:1px solid ${dark ? "#ffffff38" : "#0002"};padding:8px;border-radius:${radius}px;white-space:normal;overflow-wrap:anywhere`;
+        b.onclick = function () {
+          safe(function () {
+            localStorage.setItem(key, i ? "yes" : "no");
+          });
+          choice(!!i, !!i);
+        };
+        row.appendChild(b);
+      },
+    );
+    function sync() {
+      var modal = Array.from(
+        document.querySelectorAll(
+          'dialog[open],[role="dialog"],[aria-modal="true"],[role="alertdialog"]',
+        ),
+      ).some(function (dialog) {
+        return (
+          !dialog.closest('[hidden],[aria-hidden="true"]') &&
+          dialog.getClientRects().length &&
+          getComputedStyle(dialog).visibility !== "hidden"
+        );
+      });
+      if (banner.hidden !== modal) banner.hidden = modal;
+      if (banner.style.display !== (modal ? "none" : "block"))
+        banner.style.display = modal ? "none" : "block";
+    }
+    document.body.appendChild(banner);
+    sync();
+    observer = new MutationObserver(function (changes) {
+      if (changes.some((x) => !banner.contains(x.target))) sync();
+    });
+    observer.observe(document.body, {
+      subtree: true,
+      attributes: true,
+      childList: true,
+      attributeFilter: [
+        "open",
+        "hidden",
+        "aria-hidden",
+        "aria-modal",
+        "class",
+        "style",
+        "role",
+      ],
+    });
+  }
+  if (document.body) prompt();
+  else document.addEventListener("DOMContentLoaded", prompt, { once: true });
 })(window.__nativeSiteConfig);
 
 </script><!-- native-events:end -->
