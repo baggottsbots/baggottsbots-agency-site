@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/services/ai-training-workshops/</loc>
+    <lastmod>2026-12-23T21:45:07.278Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/services/ai-agents-chatbots/</loc>
     <lastmod>2026-12-23T21:44:57.778Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -151,17 +156,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/services/seo/</loc>
-    <lastmod>2026-12-23T21:38:37.203Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/services/ai-training-workshops/</loc>
-    <lastmod>2026-12-23T21:38:37.203Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/services/custom-software-development/</loc>
+    <loc>https://baggottsbots.com/services/email-marketing/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -171,7 +166,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/services/google-ads-management/</loc>
+    <loc>https://baggottsbots.com/services/custom-software-development/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -186,7 +181,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/services/email-marketing/</loc>
+    <loc>https://baggottsbots.com/services/seo/</loc>
+    <lastmod>2026-12-23T21:38:37.203Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://baggottsbots.com/services/google-ads-management/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
