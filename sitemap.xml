@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/blog/</loc>
+    <lastmod>2026-12-23T21:40:14.989Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/ai-training-hilton-head-island-sc/</loc>
     <lastmod>2026-12-23T21:40:04.475Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -31,7 +36,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/marketing-company-hilton-head-island-sc/</loc>
+    <loc>https://baggottsbots.com/blog/chatbot-builder-ai-g2-awards/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -161,11 +166,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/blog/</loc>
-    <lastmod>2026-12-23T21:38:37.203Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
     <loc>https://baggottsbots.com/contact/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -186,7 +186,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/blog/chatbot-builder-ai-g2-awards/</loc>
+    <loc>https://baggottsbots.com/marketing-company-hilton-head-island-sc/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
