@@ -109,6 +109,99 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
+
+<!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
+<!-- Custom Head HTML -->
+<script src="https://paymegpt.com/widget.js" data-widget="92916885" async></script>
+
+<!-- native-events:start --><script>window.__nativeSiteConfig={"ga4":"G-TKGY8VC059","meta":"1685211293354991","ads":"AW-652189019","label":"rLsUCL2lndMdENu6_rYC","phone":true,"consent":"prompt","site":"2:baggottsbots:baggottsbots-agency-site","origins":["https://paymegpt.com"]};
+/* Runs only on pages whose owner has reviewed and enabled native tracking. */
+(function(c){
+  'use strict';
+  if (!c || window.__siteTrackingLoaded) return;
+  window.__siteTrackingLoaded=true;
+  var seen=new Set(), recent=new Map(), ga=false, ads=false, google=false, meta=false;
+  var layer=window.dataLayer=window.dataLayer||[];
+  var tag=window.gtag=window.gtag||function(){layer.push(arguments)};
+  function load(src){var s=document.createElement('script');s.async=true;s.src=src;document.head.appendChild(s)}
+  function safe(fn){try{fn()}catch(_){}}
+  function consent(analytics,marketing){
+    var blocked=navigator.globalPrivacyControl===true;
+    ga=analytics===true&&!blocked; ads=marketing===true&&!blocked;
+    if(meta) safe(function(){window.fbq('consent',ads?'grant':'revoke')});
+    if((ga&&c.ga4)||(ads&&c.ads)) safe(function(){
+      if(!google){google=true;load('https://www.googletagmanager.com/gtag/js?id='+(ga&&c.ga4||c.ads));tag('js',new Date())}
+      if(ga&&c.ga4&&!seen.has('ga')){seen.add('ga');tag('config',c.ga4,{send_page_view:true})}
+      if(ads&&c.ads&&!seen.has('ads')){seen.add('ads');tag('config',c.ads,{send_page_view:false})}
+    });
+    if(ads&&c.meta&&!meta) safe(function(){
+      meta=true;
+      if(!window.fbq){var f=window.fbq=function(){f.callMethod?f.callMethod.apply(f,arguments):f.queue.push(arguments)};window._fbq=f;f.queue=[];f.push=f;f.loaded=true;f.version='2.0';load('https://connect.facebook.net/en_US/fbevents.js')}
+      window.fbq('init',c.meta);window.fbq('trackSingle',c.meta,'PageView');
+    });
+  }
+  function lead(id,key){
+    if(seen.has(id))return;
+    seen.add(id);
+    var now=Date.now();if(now-(recent.get(key)||0)<2500)return;recent.set(key,now);
+    if(ga&&c.ga4)safe(function(){tag('event','generate_lead',{send_to:c.ga4})});
+    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Lead',{},{eventID:id})});
+    if(ads&&c.ads)safe(function(){tag('event','conversion',{send_to:c.ads+'/'+c.label,transaction_id:id})});
+  }
+  window.addEventListener('paymegpt-form:submitted',function(e){
+    var d=e.detail||{};if(/^[1-9]\d*$/.test(d.formId)&&/^[1-9]\d*$/.test(d.submissionId))lead('form-'+d.formId+'-'+d.submissionId,'form-'+d.formId);
+  });
+  document.addEventListener('click',function(event){
+    var a=event.target.closest&&event.target.closest('a[href]');if(!a||a.protocol!=='tel:')return;
+    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Contact')});
+    if(ga&&c.phone&&c.ga4)safe(function(){tag('event','phone_click',{send_to:c.ga4})});
+  },true);
+  var original=window.fetch;
+  if(original)window.fetch=function(input,init){
+    var match, url;
+    try{
+      url=new URL(input.url||String(input),location.href);
+      if((init&&init.method||input.method||'GET').toUpperCase()==='POST' && (url.origin===location.origin||c.origins.includes(url.origin)))match=url.pathname.match(/^\/api\/webhooks\/flow\/([\w-]+)\/[^/]+\/?$/);
+      if(match && window.PMGAds && init && typeof init.body==='string' && new Headers(init.headers).get('content-type')?.includes('application/json')){
+        var data=JSON.parse(init.body), attribution=window.PMGAds.attribution();
+        if(data && !Array.isArray(data)&&typeof data==='object'&&Object.keys(attribution).length)init=Object.assign({},init,{body:JSON.stringify(Object.assign(data,{ad_attribution:attribution}))});
+      }
+    }catch(_){}
+    var result=original.call(this,input,init);if(!match)return result;
+    return result.then(function(res){
+      if(res.ok)safe(function(){res.clone().json().then(function(body){
+        if(body.success===true&&body.contactId&&body.flowRunId&&/^[\w-]{1,120}$/.test(body.flowRunId))lead('flow-'+match[1]+'-'+body.flowRunId,'flow-'+match[1]);
+      }).catch(function(){})});return res;
+    });
+  };
+  window.PMGAds={attribution:function(){var a={};if(!ads)return a;var u=new URL(location.href);['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid'].forEach(function(k){var v=u.searchParams.get(k);if(v)a[k]=v.slice(0,300)});if(Object.keys(a).length){a.landing_page=u.origin+u.pathname;a.captured_at=new Date().toISOString()}return a}};
+  var decided=false;
+  var key='site-tracking-choice:'+c.site, banner;
+  function choice(a,m){decided=true;if(banner)banner.remove();consent(a,m)}
+  window.addEventListener('pmg:consent',function(e){choice(e.detail?.analytics,e.detail?.marketing)});
+  var signals={};
+  function checkSignals(){var found=false;for(var i=0;i<layer.length;i++){var item=layer[i];if(item&&item[0]==='consent'&&item[2]){found=true;Object.assign(signals,item[2])}}
+    if(found)choice(signals.analytics_storage==='granted',signals.ad_storage==='granted'&&signals.ad_user_data!=='denied');return found}
+  if(navigator.globalPrivacyControl===true)return;
+  var oldPush=layer.push;
+  layer.push=function(){var result=oldPush.apply(this,arguments);for(var j=0;j<arguments.length;j++)if(arguments[j]?.[0]==='consent')checkSignals();return result};
+  if(checkSignals())return;
+  if(window.PMGConsent){choice(window.PMGConsent.analytics,window.PMGConsent.marketing);return}
+  if(c.consent!=='prompt')return;
+  var saved;safe(function(){saved=localStorage.getItem(key)});
+  if(saved){choice(saved==='yes',saved==='yes');return}
+  function prompt(){
+    if(decided)return;
+    banner=document.createElement('aside');banner.setAttribute('aria-label','Privacy choices');banner.style.cssText='position:fixed;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;background:#fff;color:#15171a;box-shadow:0 4px 24px #0003;border-radius:12px;padding:16px;z-index:2147483646;font:15px/1.4 system-ui';
+    banner.textContent='Allow analytics and advertising cookies to measure visits, enquiries and phone clicks?';
+    var row=document.createElement('div');banner.appendChild(row);
+    ['Decline','Allow'].forEach(function(label,i){var b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;color:inherit;background:transparent;border:1px solid;padding:8px 16px;border-radius:8px;margin:10px 10px 0 0';b.onclick=function(){safe(function(){localStorage.setItem(key,i?'yes':'no')});choice(!!i,!!i)};row.appendChild(b)});document.body.appendChild(banner);
+  }
+  if(document.body)prompt();else document.addEventListener('DOMContentLoaded',prompt,{once:true});
+})(window.__nativeSiteConfig);
+
+</script><!-- native-events:end -->
+<!-- TRACKING:HEAD END -->
 <script data-lp-token-hydrate>
 (function(){try{
   var slug="digital-marketing-agency-bluffton-sc";
@@ -129,18 +222,6 @@
   if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
 }catch(e){}})();
 </script>
-
-<!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
-<!-- Google Analytics (GA4) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDFXLBJ2WC"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZDFXLBJ2WC');</script>
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9JV3CX4');</script>
-
-<!-- Custom Head HTML -->
-<script src="https://paymegpt.com/widget.js" data-widget="92916885" async></script>
-<!-- TRACKING:HEAD END -->
 
 <script data-field-replace>
 (function(){
@@ -942,18 +1023,5 @@ W.addEventListener('load',function(){size();ST.refresh()});
 <script>
 (function(){var HOOK='https://paymegpt.com/api/webhooks/flow/10314/5271130f5a817b6fc1ca4bd2b1cf92e0d8f350e98268de8dd14e6b0b7028affd';var pop=document.getElementById('bbPop'),back=document.getElementById('bbBack'),closeBtn=document.getElementById('bbClose'),card=document.getElementById('nlCard'),form=document.getElementById('nlForm'),btn=document.getElementById('nlBtn'),err=document.getElementById('nlErr'),nm=document.getElementById('nlName'),em=document.getElementById('nlEmail'),ph=document.getElementById('nlPhone'),ck=document.getElementById('nlCk'),ckWrap=document.getElementById('nlCkWrap');if(!pop||!form)return;var seen=false,sub=false;try{seen=sessionStorage.getItem('bbPopSeen')==='1';sub=localStorage.getItem('bbNewsSub')==='1'}catch(e){}function show(){back.classList.add('bb-show');pop.classList.add('bb-show');pop.setAttribute('aria-hidden','false')}function hide(){back.classList.remove('bb-show');pop.classList.remove('bb-show');pop.setAttribute('aria-hidden','true');try{sessionStorage.setItem('bbPopSeen','1')}catch(e){}}if(!seen&&!sub)setTimeout(show,7000);closeBtn.addEventListener('click',hide);back.addEventListener('click',hide);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('bb-show'))hide()});function e164(p){var d=(p||'').replace(/\D/g,'');if(!d)return'';if(d.length===10)return'+1'+d;return'+'+d}function bad(el,on){el.classList.toggle('nl-bad',on)}[nm,em].forEach(function(i){i.addEventListener('input',function(){bad(i.parentNode,false);err.textContent=''})});ck.addEventListener('change',function(){bad(ckWrap,false);err.textContent=''});form.addEventListener('submit',function(e){e.preventDefault();err.textContent='';var name=nm.value.trim(),email=em.value.trim(),phone=e164(ph.value);bad(nm.parentNode,!name);var okEmail=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);bad(em.parentNode,!okEmail);bad(ckWrap,!ck.checked);if(!name){err.textContent='Please add your full name.';nm.focus();return}if(!okEmail){err.textContent='Please add a valid email.';em.focus();return}if(!ck.checked){err.textContent='Please check the box to sign up.';ck.focus();return}btn.disabled=true;btn.firstChild.nodeValue='Signing you up... ';var payload={contactName:name,contactEmail:email,channel:'email',data:{full_name:name,first_name:name.split(/\s+/)[0],email:email,phone:phone,consent:'Yes',source:'Website newsletter popup',page_url:location.href.split('#')[0]}};if(phone)payload.contactPhone=phone;var body=JSON.stringify(payload);function done(){try{localStorage.setItem('bbNewsSub','1');sessionStorage.setItem('bbPopSeen','1')}catch(e){}card.classList.add('nl-done');var ok=document.getElementById('nlOk');if(ok)ok.focus();setTimeout(hide,4200)}fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:body}).then(function(){done()}).catch(function(){fetch(HOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:body}).then(done,function(){btn.disabled=false;btn.firstChild.nodeValue='Sign me up ';err.textContent='Something went wrong. Please try again.'})})})})();
 </script>
-
-<!-- TRACKING:BODY START (managed by Coding Agent — do not edit) -->
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9JV3CX4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-
-<!-- Custom Body End HTML -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=AW-652189019"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-<!-- TRACKING:BODY END -->
 </body>
 </html>
