@@ -94,6 +94,96 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <!-- End SEO Meta Tags -->
+
+<!-- TRACKING:HEAD START (managed by Coding Agent — do not edit) -->
+<!-- native-events:start --><script>window.__nativeSiteConfig={"ga4":"G-TKGY8VC059","meta":"1685211293354991","ads":"AW-652189019","label":"rLsUCL2lndMdENu6_rYC","phone":true,"consent":"prompt","site":"2:baggottsbots:baggottsbots-agency-site","origins":["https://paymegpt.com"]};
+/* Runs only on pages whose owner has reviewed and enabled native tracking. */
+(function(c){
+  'use strict';
+  if (!c || window.__siteTrackingLoaded) return;
+  window.__siteTrackingLoaded=true;
+  var seen=new Set(), recent=new Map(), ga=false, ads=false, google=false, meta=false;
+  var layer=window.dataLayer=window.dataLayer||[];
+  var tag=window.gtag=window.gtag||function(){layer.push(arguments)};
+  function load(src){var s=document.createElement('script');s.async=true;s.src=src;document.head.appendChild(s)}
+  function safe(fn){try{fn()}catch(_){}}
+  function consent(analytics,marketing){
+    var blocked=navigator.globalPrivacyControl===true;
+    ga=analytics===true&&!blocked; ads=marketing===true&&!blocked;
+    if(meta) safe(function(){window.fbq('consent',ads?'grant':'revoke')});
+    if((ga&&c.ga4)||(ads&&c.ads)) safe(function(){
+      if(!google){google=true;load('https://www.googletagmanager.com/gtag/js?id='+(ga&&c.ga4||c.ads));tag('js',new Date())}
+      if(ga&&c.ga4&&!seen.has('ga')){seen.add('ga');tag('config',c.ga4,{send_page_view:true})}
+      if(ads&&c.ads&&!seen.has('ads')){seen.add('ads');tag('config',c.ads,{send_page_view:false})}
+    });
+    if(ads&&c.meta&&!meta) safe(function(){
+      meta=true;
+      if(!window.fbq){var f=window.fbq=function(){f.callMethod?f.callMethod.apply(f,arguments):f.queue.push(arguments)};window._fbq=f;f.queue=[];f.push=f;f.loaded=true;f.version='2.0';load('https://connect.facebook.net/en_US/fbevents.js')}
+      window.fbq('init',c.meta);window.fbq('trackSingle',c.meta,'PageView');
+    });
+  }
+  function lead(id,key){
+    if(seen.has(id))return;
+    seen.add(id);
+    var now=Date.now();if(now-(recent.get(key)||0)<2500)return;recent.set(key,now);
+    if(ga&&c.ga4)safe(function(){tag('event','generate_lead',{send_to:c.ga4})});
+    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Lead',{},{eventID:id})});
+    if(ads&&c.ads)safe(function(){tag('event','conversion',{send_to:c.ads+'/'+c.label,transaction_id:id})});
+  }
+  window.addEventListener('paymegpt-form:submitted',function(e){
+    var d=e.detail||{};if(/^[1-9]\d*$/.test(d.formId)&&/^[1-9]\d*$/.test(d.submissionId))lead('form-'+d.formId+'-'+d.submissionId,'form-'+d.formId);
+  });
+  document.addEventListener('click',function(event){
+    var a=event.target.closest&&event.target.closest('a[href]');if(!a||a.protocol!=='tel:')return;
+    if(ads&&c.meta)safe(function(){window.fbq('trackSingle',c.meta,'Contact')});
+    if(ga&&c.phone&&c.ga4)safe(function(){tag('event','phone_click',{send_to:c.ga4})});
+  },true);
+  var original=window.fetch;
+  if(original)window.fetch=function(input,init){
+    var match, url;
+    try{
+      url=new URL(input.url||String(input),location.href);
+      if((init&&init.method||input.method||'GET').toUpperCase()==='POST' && (url.origin===location.origin||c.origins.includes(url.origin)))match=url.pathname.match(/^\/api\/webhooks\/flow\/([\w-]+)\/[^/]+\/?$/);
+      if(match && window.PMGAds && init && typeof init.body==='string' && new Headers(init.headers).get('content-type')?.includes('application/json')){
+        var data=JSON.parse(init.body), attribution=window.PMGAds.attribution();
+        if(data && !Array.isArray(data)&&typeof data==='object'&&Object.keys(attribution).length)init=Object.assign({},init,{body:JSON.stringify(Object.assign(data,{ad_attribution:attribution}))});
+      }
+    }catch(_){}
+    var result=original.call(this,input,init);if(!match)return result;
+    return result.then(function(res){
+      if(res.ok)safe(function(){res.clone().json().then(function(body){
+        if(body.success===true&&body.contactId&&body.flowRunId&&/^[\w-]{1,120}$/.test(body.flowRunId))lead('flow-'+match[1]+'-'+body.flowRunId,'flow-'+match[1]);
+      }).catch(function(){})});return res;
+    });
+  };
+  window.PMGAds={attribution:function(){var a={};if(!ads)return a;var u=new URL(location.href);['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid'].forEach(function(k){var v=u.searchParams.get(k);if(v)a[k]=v.slice(0,300)});if(Object.keys(a).length){a.landing_page=u.origin+u.pathname;a.captured_at=new Date().toISOString()}return a}};
+  var decided=false;
+  var key='site-tracking-choice:'+c.site, banner;
+  function choice(a,m){decided=true;if(banner)banner.remove();consent(a,m)}
+  window.addEventListener('pmg:consent',function(e){choice(e.detail?.analytics,e.detail?.marketing)});
+  var signals={};
+  function checkSignals(){var found=false;for(var i=0;i<layer.length;i++){var item=layer[i];if(item&&item[0]==='consent'&&item[2]){found=true;Object.assign(signals,item[2])}}
+    if(found)choice(signals.analytics_storage==='granted',signals.ad_storage==='granted'&&signals.ad_user_data!=='denied');return found}
+  if(navigator.globalPrivacyControl===true)return;
+  var oldPush=layer.push;
+  layer.push=function(){var result=oldPush.apply(this,arguments);for(var j=0;j<arguments.length;j++)if(arguments[j]?.[0]==='consent')checkSignals();return result};
+  if(checkSignals())return;
+  if(window.PMGConsent){choice(window.PMGConsent.analytics,window.PMGConsent.marketing);return}
+  if(c.consent!=='prompt')return;
+  var saved;safe(function(){saved=localStorage.getItem(key)});
+  if(saved){choice(saved==='yes',saved==='yes');return}
+  function prompt(){
+    if(decided)return;
+    banner=document.createElement('aside');banner.setAttribute('aria-label','Privacy choices');banner.style.cssText='position:fixed;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;background:#fff;color:#15171a;box-shadow:0 4px 24px #0003;border-radius:12px;padding:16px;z-index:2147483646;font:15px/1.4 system-ui';
+    banner.textContent='Allow analytics and advertising cookies to measure visits, enquiries and phone clicks?';
+    var row=document.createElement('div');banner.appendChild(row);
+    ['Decline','Allow'].forEach(function(label,i){var b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='font:inherit;color:inherit;background:transparent;border:1px solid;padding:8px 16px;border-radius:8px;margin:10px 10px 0 0';b.onclick=function(){safe(function(){localStorage.setItem(key,i?'yes':'no')});choice(!!i,!!i)};row.appendChild(b)});document.body.appendChild(banner);
+  }
+  if(document.body)prompt();else document.addEventListener('DOMContentLoaded',prompt,{once:true});
+})(window.__nativeSiteConfig);
+
+</script><!-- native-events:end -->
+<!-- TRACKING:HEAD END -->
 <script data-lp-token-hydrate>
 (function(){try{
   var slug="contact-baggottsbots-digital-marketing";
