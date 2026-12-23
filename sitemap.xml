@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.com/about/</loc>
+    <lastmod>2026-12-23T21:39:17.573Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.com/</loc>
     <lastmod>2026-12-23T21:38:57.474Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -66,12 +71,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/blog/seo-agency-hilton-head-island-sc/</loc>
+    <loc>https://baggottsbots.com/blog/best-digital-marketing-agency-bluffton-sc/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://baggottsbots.com/blog/best-digital-marketing-agency-bluffton-sc/</loc>
+    <loc>https://baggottsbots.com/blog/seo-agency-hilton-head-island-sc/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
@@ -137,11 +142,6 @@
   </url>
   <url>
     <loc>https://baggottsbots.com/book/</loc>
-    <lastmod>2026-12-23T21:38:37.203Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.com/about/</loc>
     <lastmod>2026-12-23T21:38:37.203Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
